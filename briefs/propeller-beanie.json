@@ -1,0 +1,17 @@
+{
+  "budget": 15000,
+  "id": "propeller-beanie",
+  "kind": "prop",
+  "materials": ["fabric.velvet", "plastic.gloss", "metal.chrome"],
+  "name": "Propeller beanie",
+  "notes": "Rim in XZ plane at y = 0, crown up, face toward +Z, blades span X.",
+  "parts": ["six wool panels", "seam piping", "rolled rim", "button", "spindle", "propeller blades"],
+  "references": [],
+  "size": [0.200, 0.137, 0.180],
+  "style": "photoreal accessory",
+  "summary": "Propeller beanie, 17.6 cm wide: six striped wool panels, piped seams, rolled rim, glossy button, chrome spindle and a pitched two-blade propeller.",
+  "tags": ["prop", "fabric", "plastic", "decor"],
+  "theme": "Accessories",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

@@ -25,6 +25,10 @@ public enum AssetTag {
         "door", "window", "electronics", "book", "building", "articulated",
         // RealityHD 5: hospital interiors; `handheld` assets are grabbable by default
         "medical", "surgical", "hospital", "handheld",
+        // video FX props held in the hand
+        "fx",
+        // meme set 7: seasonal decor and podium gear
+        "halloween", "speaker",
         // ceiling-mounted: authored in place below a ceiling at y = mount height; y = 0 is the floor under it
         "ceiling",
         // RealityHD 6: kitchen and cooking

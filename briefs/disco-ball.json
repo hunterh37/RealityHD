@@ -1,0 +1,36 @@
+{
+  "budget": 15000,
+  "id": "disco-ball",
+  "kind": "prop",
+  "materials": [
+    "metal.chrome",
+    "metal.painted",
+    "metal.nickel"
+  ],
+  "name": "Disco ball",
+  "notes": "",
+  "parts": [
+    "core",
+    "mirror tiles",
+    "cap",
+    "eye ring",
+    "chain"
+  ],
+  "references": [],
+  "size": [
+    0.303,
+    0.372,
+    0.303
+  ],
+  "style": "nightclub",
+  "summary": "Mirror disco ball, 30 cm: 800+ chrome tiles on a dark core, steel cap, eye ring and hanging chain.",
+  "tags": [
+    "prop",
+    "party",
+    "metal",
+    "lighting"
+  ],
+  "theme": "Party",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

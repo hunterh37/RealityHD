@@ -1,0 +1,34 @@
+{
+  "budget": 15000,
+  "id": "popcorn-bucket",
+  "kind": "prop",
+  "materials": [
+    "paper.sheet",
+    "food.bread-toast",
+    "food.butter-cooked"
+  ],
+  "name": "Popcorn Bucket",
+  "notes": "",
+  "parts": [
+    "striped paper tub",
+    "popcorn pile",
+    "rim"
+  ],
+  "references": [],
+  "size": [
+    0.2,
+    0.26,
+    0.2
+  ],
+  "style": "movie theater, full",
+  "summary": "Striped paper popcorn tub 26 cm tall, tapered, heaped with popcorn.",
+  "tags": [
+    "prop",
+    "paper",
+    "food",
+    "handheld"
+  ],
+  "theme": "Food",
+  "threshold": 0.85,
+  "tolerance": 0.1
+}

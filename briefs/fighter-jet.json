@@ -1,0 +1,39 @@
+{
+  "budget": 14000,
+  "id": "fighter-jet",
+  "kind": "prop",
+  "materials": [
+    "metal.painted:0B2A6B",
+    "metal.painted:C9A227",
+    "metal.painted:9AA0A6",
+    "glass.cabin",
+    "metal.anodized-black",
+    "metal.titanium",
+    "emissive.flame",
+    "emissive.lamp-white"
+  ],
+  "name": "Fighter jet",
+  "notes": "Reference: twin-engine twin-tail air superiority fighter (F-15 class), blue and gold display livery.",
+  "parts": [
+    "fuselage",
+    "radome",
+    "canopy",
+    "intakes",
+    "delta wings",
+    "ailerons",
+    "stabilators",
+    "twin canted tails",
+    "nozzle petals",
+    "afterburner plume",
+    "pitot boom",
+    "gold trim"
+  ],
+  "references": [],
+  "size": [8.0, 3.7, 14.0],
+  "style": "modern fighter, smooth lofted fuselage, thin swept delta wings, glossy blue paint with gold trim, glass bubble canopy, titanium nozzles",
+  "summary": "14 m twin-tail delta-wing fighter: lofted fuselage, airfoil delta wings, canted twin tails, glass canopy, intakes, afterburner nozzle petals and plume, blue and gold livery.",
+  "tags": ["prop", "vehicle", "aerospace", "outdoor", "articulated"],
+  "theme": "Aerospace",
+  "threshold": 0.85,
+  "tolerance": 0.08
+}

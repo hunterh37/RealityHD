@@ -16,6 +16,13 @@ public enum RealWind {
     public static var sunTravel: SIMD3<Float> = SIMD3(0, -1, 0)
 }
 
+/// Opt-in procedural growth shader. Set before the first material loads; adds the `Growth` vertex
+/// displacement (see `RealShaderOptions.grow`) to every near-LOD wind material.
+@MainActor
+public enum RealGrowth {
+    public static var enabled = false
+}
+
 /// Aerial perspective applied by every ShaderGraph material (set by RealEnvironment from the sky).
 @MainActor
 public enum RealAtmosphere {
@@ -329,6 +336,7 @@ public final class RealMaterialCache {
         let perf = RealPerformance.active
         o.cutout = s.mode == .cutout; o.aoMap = t.ao != nil; o.metallicMap = t.metallic != nil
         o.wind = s.wind > 0 && perf.wind && !far; o.translucency = s.translucency > 0 && perf.translucency && !far; o.antiTile = s.antiTile && perf.antiTile
+        o.grow = RealGrowth.enabled && o.wind
         o.topLayer = s.topAmount > 0 && perf.snowLayer; o.fog = perf.fog; o.triplanar = s.triplanar
         o.instanceJitter = jitter != .zero && perf.instanceVariation
         o.transparent = s.mode == .transparent

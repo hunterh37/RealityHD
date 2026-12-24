@@ -1,0 +1,38 @@
+{
+  "budget": 14000,
+  "id": "energy-drink-can",
+  "kind": "prop",
+  "materials": [
+    "metal.aluminum",
+    "plastic.gloss",
+    "metal.chrome",
+    "metal.painted"
+  ],
+  "name": "Energy drink can",
+  "notes": "",
+  "parts": [
+    "aluminum body",
+    "printed wrap",
+    "bolt logo",
+    "rim",
+    "lid",
+    "stay tab"
+  ],
+  "references": [],
+  "size": [
+    0.066,
+    0.158,
+    0.066
+  ],
+  "style": "convenience store",
+  "summary": "Energy drink can, 473 ml: aluminum body, printed black and neon green wrap with bolt logo, curled rim, stay-tab lid.",
+  "tags": [
+    "prop",
+    "drink",
+    "handheld",
+    "metal"
+  ],
+  "theme": "Drink",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

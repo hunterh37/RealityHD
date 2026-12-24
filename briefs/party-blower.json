@@ -1,0 +1,17 @@
+{
+  "budget": 12000,
+  "id": "party-blower",
+  "kind": "prop",
+  "materials": ["paper.sheet", "plastic.gloss", "metal.aluminum-brushed"],
+  "name": "Party blower",
+  "notes": "Mouthpiece lip at the origin, tube along +Z, curl toward +Y, y = 0 at the lowest point.",
+  "parts": ["mouthpiece", "foil joint band", "striped paper tube", "curl", "tip bead"],
+  "references": [],
+  "size": [0.015, 0.049, 0.149],
+  "style": "photoreal accessory",
+  "summary": "Party blower, 21 cm long: glossy mouthpiece, foil joint band and a tapered red and cream striped paper tube curling at the tip.",
+  "tags": ["prop", "paper", "plastic", "handheld", "decor"],
+  "theme": "Party",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

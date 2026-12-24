@@ -1,0 +1,37 @@
+{
+  "budget": 10000,
+  "id": "pinwheel",
+  "kind": "prop",
+  "materials": [
+    "paper.sheet",
+    "plastic.gloss",
+    "metal.chrome",
+    "wood.maple-natural"
+  ],
+  "name": "Pinwheel",
+  "notes": "",
+  "parts": [
+    "striped vanes",
+    "bead hub",
+    "pin",
+    "dowel stick"
+  ],
+  "references": [],
+  "size": [
+    0.15,
+    0.33,
+    0.04
+  ],
+  "style": "paper toy",
+  "summary": "Paper pinwheel, 15 cm: four curled striped vanes, plastic bead hub, steel pin, wooden dowel stick.",
+  "tags": [
+    "prop",
+    "paper",
+    "handheld",
+    "playground",
+    "decor"
+  ],
+  "theme": "Toys",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

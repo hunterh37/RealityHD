@@ -3,6 +3,12 @@ import RealCore
 public extension MaterialLibrary {
     /// Metals. `metal.painted` takes a tint suffix: `metal.painted:B0241A`.
     static let metal: [MaterialSpec] = [
+        // Satin titanium (glasses frames, watch cases): cool grey, fine directional brush, mid roughness.
+        MaterialSpec(key: "metal.titanium-satin", program: .brushedMetal).with {
+            $0.colorA = linear(0xA4A7AB); $0.colorB = linear(0x84878B)
+            $0.knobs = V4(0.5, 0.45, 0.2, 0.1); $0.seed = 2611; $0.tileSize = 0.12; $0.normalStrength = 0.12
+            $0.hasMetallicMap = true; $0.metallic = 1; $0.roughness = 0.3
+        },
         MaterialSpec(key: "metal.painted", program: .paintedMetal).with {
             $0.colorA = linear(0x2E4A36); $0.colorC = linear(0x5A2E1A, 0.0); $0.knobs = V4(0.5, 0.4, 0.38, 0)
             $0.tileSize = 0.8; $0.hasMetallicMap = true; $0.normalStrength = 1.5; $0.resolution = 1024

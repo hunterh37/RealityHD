@@ -326,7 +326,7 @@ public struct WoodshopScene: RealSceneBuilder {
         scene.add(CordlessDrill(), at: place(wx + 0.5, wz - 0.05, y: top, yaw: -30), seed: seed &+ 101, state: "idle")
         scene.add(ScrewBox(), at: place(wx + 0.72, wz - 0.18, y: top, yaw: 8), seed: seed &+ 102)
         scene.add(WoodGlue(), at: place(wx - 0.75, wz - 0.2, y: top, yaw: 25), seed: seed &+ 103)
-        scene.add(SafetyGlasses(), at: place(wx + 0.25, wz + 0.15, y: top, yaw: -15), seed: seed &+ 104)
+        scene.add(SafetyGlasses(), at: place(wx + 0.25, wz + 0.15, y: top, yaw: -15), seed: seed &+ 104, state: "folded")
         scene.add(Lumber().with { $0.length = 0.7; $0.width = 0.14; $0.thickness = 0.019; $0.material = "wood.lumber-oak" },
                   at: place(wx - 0.1, wz + 0.02, y: top, yaw: 4), seed: seed &+ 105)
         scene.add(BarClamp(), at: place(wx - 0.45, wz + 0.14, y: top, yaw: 80), seed: seed &+ 106)

@@ -27,6 +27,8 @@ public struct BattingHelmet: RealAsset {
     public var trim: MaterialKey = "rubber"
     /// true: flap on the left (right-handed batter); false: flap on the right.
     public var leftFlap: Bool = true
+    /// Worn pose: no ground settle, yaw or ground AO; origin at the centre of the opening at the ear line, front +Z.
+    public var worn: Bool = false
     public init() {}
 
     /// Rim depth below the ear line by azimuth (degrees, 0 = front, 90 = +X). Negative is above it.
@@ -154,6 +156,7 @@ public struct BattingHelmet: RealAsset {
                       Xform(translation: p - nn * 0.0011, rotation: rot * simd_quatf(angle: yaw, axis: .up)))
             }
         }
+        if worn { return m }
         // Settle on the ground: pick the roll/pitch with the lowest centre of mass.
         let probe = outer.positions + brim.positions
         let com = V3(0, cy + ay * 0.25, -0.01)
@@ -169,5 +172,24 @@ public struct BattingHelmet: RealAsset {
         m = m.transformed(Xform(translation: V3(-(bb.min.x + bb.max.x) / 2, -bb.min.y, -(bb.min.z + bb.max.z) / 2)))
         groundAO(&m, height: 0.06, floor: 0.5)
         return m
+    }
+}
+
+/// Batting helmet in its worn pose: front +Z, +Y up, origin at the opening centre on the ear line, left flap at +X.
+public struct BattingHelmetWorn: RealAsset {
+    public static let id = "batting-helmet-worn"
+    public static let summary = "Batting helmet in worn pose: glossy shell, left ear flap, foam liner, origin at the opening centre on the ear line."
+    public static let tags = ["prop", "headwear", "worn", "sports", "plastic"]
+    public static let budget = 10000
+    public static let author = "hunter"
+    public static let preview = PreviewHint(azimuth: 55, elevation: 20, distance: 0.9, ground: false, studio: true)
+    /// Shell material key.
+    public var shell: MaterialKey = "plastic.helmet"
+    /// true: flap on the left (right-handed batter).
+    public var leftFlap: Bool = true
+    public init() {}
+    public func build(seed: UInt64) -> LODModel {
+        var h = BattingHelmet(); h.worn = true; h.shell = shell; h.leftFlap = leftFlap
+        return h.build(seed: seed)
     }
 }

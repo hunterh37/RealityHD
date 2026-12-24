@@ -1,0 +1,41 @@
+{
+  "budget": 15000,
+  "id": "boombox",
+  "kind": "prop",
+  "materials": [
+    "plastic.gloss",
+    "plastic.matte",
+    "metal.chrome",
+    "glass.clear"
+  ],
+  "name": "Boombox",
+  "notes": "",
+  "parts": [
+    "body",
+    "speaker pods",
+    "cones",
+    "cassette door",
+    "dial",
+    "keys",
+    "knobs",
+    "handle",
+    "antenna"
+  ],
+  "references": [],
+  "size": [
+    0.59,
+    0.475,
+    0.188
+  ],
+  "style": "1980s street stereo",
+  "summary": "Boombox, 50 cm: black body, two chrome speaker pods with cones, cassette door, dial, knobs, handle, antenna.",
+  "tags": [
+    "prop",
+    "audio",
+    "handheld",
+    "electronics"
+  ],
+  "theme": "Audio",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

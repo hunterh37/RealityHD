@@ -1,0 +1,37 @@
+{
+  "budget": 15000,
+  "id": "pedestal-fan",
+  "kind": "prop",
+  "materials": [
+    "plastic.gloss",
+    "plastic.matte",
+    "metal.chrome"
+  ],
+  "name": "Pedestal Fan",
+  "notes": "Cage faces +Z. Joints: tilt (head, about X), spin (blades, about Z).",
+  "parts": [
+    "wire cage",
+    "front grill",
+    "back grill",
+    "five blades",
+    "motor housing",
+    "yoke",
+    "telescoping pole",
+    "round base"
+  ],
+  "references": [],
+  "size": [
+    0.432,
+    1.216,
+    0.409
+  ],
+  "style": "household oscillating fan, white and chrome",
+  "summary": "Pedestal fan, 1.2 m: wire cage with rings and ribs, 5 curved blades, motor, telescoping pole, round base; spin and tilt joints.",
+  "tags": [
+    "prop",
+    "appliance"
+  ],
+  "theme": "Home",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}
