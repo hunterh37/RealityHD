@@ -8,9 +8,9 @@ public struct BaseballCap: RealAsset {
     public static let id = "baseball-cap"
     public static let summary = "Six-panel baseball cap: puckered twill panels, seam piping, eyelets, button, curved brim, snap strap."
     public static let tags = ["prop", "fabric", "sports", "decor"]
-    public static let budget = 15_000
+    public static let budget = 19_000
     public static let author = "realityhd"
-    public static let preview = PreviewHint(azimuth: 35, elevation: 20, distance: 0.8, studio: true)
+    public static let preview = PreviewHint(azimuth: 35, elevation: 20, distance: 1.0, studio: true)
 
     /// Twill panels and brim.
     public var twill: MaterialKey = "fabric.canvas:1B2A4E"

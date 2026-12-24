@@ -10,7 +10,7 @@ public struct AviatorSunglasses: RealAsset {
     public static let id = "aviator-sunglasses"
     public static let summary = "Aviator sunglasses, 14 cm wide: gold wire frame, double bridge, nose pads, acetate temple tips and gradient tinted teardrop lenses."
     public static let tags = ["prop", "handheld", "metal", "glass", "decor"]
-    public static let budget = 12_000
+    public static let budget = 15_000
     public static let author = "realityhd"
     public static let preview = PreviewHint(azimuth: 24, elevation: 14, distance: 1.3, studio: true)
 

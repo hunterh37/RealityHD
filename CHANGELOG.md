@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Catch-up merge: 104 assets built for single projects and never merged (worn headwear, eyewear, aircraft, ships, creatures,
+  food, party, facade parts, `atm-machine`, `pistol-9mm`, `novelty-hat`, `graduation-cap`, `graduation-gown`). Full list in the README.
+- Materials: `jewelry` and `eyewear` families, `fabric.gown*`, trout skin and fin.
+- Tag `centered-origin`: origin at the body centre or waterline (aircraft, ships, floating creatures).
+- CLI: `render --no-sky` draws an asset on a plain background.
+- Fix: `trooper-armor` declared its `blaster` part twice and crashed when its rig was built.
 - Grocery pack (`Props/Grocery/`, tag `grocery`): fixtures `grocery-gondola` (double-sided 1.2 x 1.8 x 0.9 m),
   `gondola-endcap`, `refrigerated-case`, `freezer-case` (articulated doors), `produce-display-table`, `checkout-lane`,
   `shopping-cart` (articulated child seat), `shopping-basket`, `grocery-aisle-sign`, `sale-sign`, `floor-tile-grocery`;

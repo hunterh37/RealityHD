@@ -12,7 +12,7 @@ public struct PbjSandwich: RealFood {
     public static let budget = 15_000
     public static let author = "realityhd"
     public static let kind = FoodKind.batter
-    public static let preview = PreviewHint(azimuth: 28, elevation: 24, distance: 0.62, studio: true)
+    public static let preview = PreviewHint(azimuth: 28, elevation: 24, distance: 1.0, studio: true)
 
     /// Slice width (m).
     public var width: Float = 0.19

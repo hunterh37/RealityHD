@@ -9,7 +9,7 @@ public struct PartyConeHatWorn: RealAsset {
     public static let tags = ["prop", "headwear", "worn", "party", "paper", "fun"]
     public static let budget = 7_500
     public static let author = "realityhd"
-    public static let preview = PreviewHint(azimuth: 24, elevation: 16, distance: 0.55, ground: false, studio: true)
+    public static let preview = PreviewHint(azimuth: 24, elevation: 16, distance: 1.0, ground: false, studio: true)
 
     public var base: UInt32 = 0x42A5F5
     public var stripe: UInt32 = 0xFFEE58
@@ -24,7 +24,7 @@ public struct PartyConeHatWorn: RealAsset {
             let y1 = Float(band + 1) / 5 * H
             let r0 = R * (1 - y0 / H) + 0.001
             let r1 = R * (1 - y1 / H) + 0.001
-            let mat = "paper.matte:\(String((band % 2 == 0 ? base : stripe), radix: 16, uppercase: true))"
+            let mat = "plastic.matte:\(String((band % 2 == 0 ? base : stripe), radix: 16, uppercase: true))"
             m.add(Prim.lathe([V2(r0, y0), V2(r1, y1), V2(max(0, r1 - 0.0015), y1), V2(max(0, r0 - 0.0015), y0)], segments: 48, seamTile: 0.1, material: mat))
         }
         m.add(Prim.sphere(radius: 0.016, segments: 16, material: "fabric.velvet:FF7043"), Xform(translation: V3(0, H + 0.008, 0)))

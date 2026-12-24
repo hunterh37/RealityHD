@@ -8,7 +8,7 @@ public struct JackOLantern: RealAsset {
     public static let id = "jack-o-lantern"
     public static let summary = "Jack-o'-lantern, 30 cm: ribbed carved gourd, curved stem, tendril, cut eyes, nose and jagged mouth, inner emissive glow."
     public static let tags = ["prop", "halloween", "decor", "handheld"]
-    public static let budget = 32_000
+    public static let budget = 45_000
     public static let author = "realityhd"
     public static let preview = PreviewHint(azimuth: 20, elevation: 12, distance: 0.9, studio: true)
 

@@ -9,7 +9,7 @@ public struct BeeAntennaeWorn: RealAsset {
     public static let tags = ["prop", "headwear", "worn", "party", "fun"]
     public static let budget = 6_500
     public static let author = "realityhd"
-    public static let preview = PreviewHint(azimuth: 24, elevation: 14, distance: 0.5, ground: false, studio: true)
+    public static let preview = PreviewHint(azimuth: 24, elevation: 14, distance: 1.0, ground: false, studio: true)
 
     public init() {}
 
@@ -26,12 +26,12 @@ public struct BeeAntennaeWorn: RealAsset {
                 return base + V3(s * 0.008 * sin(t * 5), 0.14 * t, -0.01 * t)
             }
             m.add(Prim.tube(path, radii: path.map { _ in 0.0018 }, sides: 6, seamTile: 0.04, material: "plastic.matte:222222"))
-            m.add(Prim.sphere(radius: 0.018, segments: 14, material: "fabric.velvet:FFD54F"), Xform(translation: path.last!))
-            m.add(Prim.sphere(radius: 0.007, segments: 10, material: "fabric.velvet:111111"), Xform(translation: path.last! + V3(0, 0, 0.014)))
+            m.add(Prim.superellipsoid(V3(repeating: 0.036), exponent: 2, subdivisions: 7, material: "fabric.velvet:FFD54F"), Xform(translation: path.last!))
+            m.add(Prim.superellipsoid(V3(repeating: 0.014), exponent: 2, subdivisions: 5, material: "fabric.velvet:111111"), Xform(translation: path.last! + V3(0, 0, 0.014)))
             // Dangling honey charm.
             let hpath = (0...6).map { k -> V3 in let t = Float(k) / 6; return path.last! + V3(0, -0.032 * t, 0.012) }
             m.add(Prim.tube(hpath, radii: hpath.map { _ in 0.0012 }, sides: 5, seamTile: 0.04, material: "metal.chrome"))
-            m.add(Prim.superellipsoid(V3(0.006, 0.0085, 0.006), exponent: 2.0, subdivisions: 8, material: "plastic.gloss:FFB300"), Xform(translation: hpath.last!))
+            m.add(Prim.superellipsoid(V3(0.006, 0.0085, 0.006), exponent: 2.0, subdivisions: 4, material: "plastic.gloss:FFB300"), Xform(translation: hpath.last!))
         }
         _ = rng.float()
         return LODModel(m)

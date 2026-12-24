@@ -9,7 +9,7 @@ import Foundation
 public struct Sandworm: RealArticulated {
     public static let id = "sandworm"
     public static let summary = "60 m sandworm arcing out of the ground, 12 m head with three petal jaws, quartz teeth, ember throat and joints emerge, mouth, sway, glow."
-    public static let tags = ["prop", "creature", "monster", "desert", "outdoor", "articulated"]
+    public static let tags = ["prop", "creature", "monster", "desert", "outdoor", "articulated", "centered-origin"]
     public static let budget = 14_000
     public static let author = "realityhd"
     public static let preview = PreviewHint(azimuth: 30, elevation: 12, distance: 1.3, studio: true)

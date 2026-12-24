@@ -8,9 +8,9 @@ public struct MascotPip: RealAsset {
     public static let id = "mascot-pip"
     public static let summary = "Pip, chunky party pet: glossy cherry bean body, big eyes, striped party hat, nub arms and feet."
     public static let tags = ["prop", "plastic", "handheld"]
-    public static let budget = 30000
+    public static let budget = 36_000
     public static let author = "realityhd"
-    public static let preview = PreviewHint(azimuth: 20, elevation: 10, distance: 1.7, studio: true)
+    public static let preview = PreviewHint(azimuth: 20, elevation: 10, distance: 1.0, studio: true)
 
     /// Body, belly, hat, stripe, cheek and ink colors.
     public var body: UInt32 = 0xFF3B5C

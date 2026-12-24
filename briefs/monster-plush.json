@@ -1,29 +1,23 @@
 {
-  "budget" : 10000,
-  "id" : "monster-plush",
-  "kind" : "prop",
-  "materials" : [
-
-  ],
-  "name" : "Monster plush",
-  "notes" : "",
-  "parts" : [
-
-  ],
-  "references" : [
-
-  ],
-  "size" : [
+  "budget": 10000,
+  "id": "monster-plush",
+  "kind": "prop",
+  "materials": [],
+  "name": "Monster plush",
+  "notes": "",
+  "parts": [],
+  "references": [],
+  "size": [
     0,
     0,
     0
   ],
-  "style" : "TODO: era, condition, finish",
-  "summary" : "TODO: one sentence, what it is and how it's built.",
-  "tags" : [
+  "style": "TODO: era, condition, finish",
+  "summary": "Fuzzy goblin plush keychain 12 cm tall: pear body, big head, long ears, glossy eyes, jagged white-teeth grin, short fur, chrome ring, hangs from the ring.",
+  "tags": [
     "prop"
   ],
-  "theme" : "Toys",
-  "threshold" : 0.85,
-  "tolerance" : 0.08
+  "theme": "Toys",
+  "threshold": 0.85,
+  "tolerance": 0.08
 }

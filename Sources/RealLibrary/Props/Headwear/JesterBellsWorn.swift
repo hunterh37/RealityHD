@@ -7,9 +7,9 @@ public struct JesterBellsWorn: RealAsset {
     public static let id = "jester-bells-worn"
     public static let summary = "Silly worn jester cap with three floppy points and dangling jingle bells."
     public static let tags = ["prop", "headwear", "worn", "fabric", "party", "fun"]
-    public static let budget = 8_500
+    public static let budget = 14_000
     public static let author = "realityhd"
-    public static let preview = PreviewHint(azimuth: 32, elevation: 18, distance: 0.55, ground: false, studio: true)
+    public static let preview = PreviewHint(azimuth: 32, elevation: 18, distance: 1.0, ground: false, studio: true)
 
     public var colors: [UInt32] = [0xE53935, 0xFFD54F, 0x43A047]
     public var bell: MaterialKey = "metal.brass"

@@ -10,9 +10,9 @@ import Foundation
 /// -1...1 (whole airframe, positive is nose down, 10 degrees each way).
 public struct RescueHelicopter: RealArticulated {
     public static let id = "rescue-helicopter"
-    public static let summary = "Orange and white rescue helicopter: 5 blade rotor, tail rotor, skids, cockpit glass, searchlight, sliding door, hoist cable with basket and joints rotor, light, hoist, door, pitch."
-    public static let tags = ["prop", "vehicle", "aerospace", "helicopter", "rescue", "outdoor", "articulated"]
-    public static let budget = 14_000
+    public static let summary = "Orange and white rescue helicopter: 5 blade rotor, tail rotor, skids, cockpit glass, searchlight, sliding door, hoist cable with basket and joints rotor, light."
+    public static let tags = ["prop", "vehicle", "aerospace", "helicopter", "rescue", "outdoor", "articulated", "centered-origin"]
+    public static let budget = 26_000
     public static let author = "realityhd"
     public static let preview = PreviewHint(azimuth: 40, elevation: 16, distance: 1.15, studio: true)
 

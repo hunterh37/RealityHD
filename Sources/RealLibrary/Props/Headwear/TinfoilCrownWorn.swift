@@ -7,9 +7,9 @@ public struct TinfoilCrownWorn: RealAsset {
     public static let id = "tinfoil-crown-worn"
     public static let summary = "Silly crumpled tinfoil crown with dangling utensil charms — proudly useless royalty."
     public static let tags = ["prop", "headwear", "worn", "metal", "party", "fun"]
-    public static let budget = 6_000
+    public static let budget = 8_000
     public static let author = "realityhd"
-    public static let preview = PreviewHint(azimuth: 30, elevation: 16, distance: 0.5, ground: false, studio: true)
+    public static let preview = PreviewHint(azimuth: 30, elevation: 16, distance: 1.0, ground: false, studio: true)
 
     public init() {}
 

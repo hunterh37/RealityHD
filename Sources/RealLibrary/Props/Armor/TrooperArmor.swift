@@ -87,13 +87,12 @@ public struct TrooperArmor: RealArticulated {
         let hip = V3(0, -0.53, 0)
 
         for name in ["visor", "blaster", "recoil", "scuff"] {
-            _ = rig.part(name, pivot: .zero, joint: .hinge(axis: Y, 0...1, duration: 0.5))
+            _ = rig.part(name, pivot: name == "blaster" ? Self.grip : .zero, joint: .hinge(axis: Y, 0...1, duration: 0.5))
         }
         let pivots: [(String, V3)] = [
             ("helmet", V3(0, 0, 0)), ("chest", V3(0, -0.18, 0.12)), ("back", V3(0, -0.20, -0.12)),
             ("shoulderL", V3(Self.shoulderX, -0.05, 0)), ("shoulderR", V3(-Self.shoulderX, -0.05, 0)),
             ("gauntletL", V3(Self.elbowX, Self.elbowY, 0)), ("gauntletR", V3(-Self.elbowX, Self.elbowY, 0)),
-            ("blaster", Self.grip),
         ]
         for (name, p) in pivots { _ = rig.part(name, pivot: p, joint: .fixed) }
         _ = rig.part("visorGlint", parent: "helmet", pivot: V3(0, 0.17, 0.1), joint: .fixed, options: 2)

@@ -9,7 +9,7 @@ import Foundation
 public struct Kraken: RealArticulated {
     public static let id = "kraken"
     public static let summary = "18 m kraken with wet crimson mantle, glowing eyes, 8 tapered 30 m arms with sucker rows and joints rise, arms, curl, thrash, eye."
-    public static let tags = ["prop", "animal", "marine", "monster", "outdoor", "articulated"]
+    public static let tags = ["prop", "animal", "marine", "monster", "outdoor", "articulated", "centered-origin"]
     public static let budget = 14_000
     public static let author = "realityhd"
     public static let preview = PreviewHint(azimuth: 35, elevation: 14, distance: 1.1, studio: true)

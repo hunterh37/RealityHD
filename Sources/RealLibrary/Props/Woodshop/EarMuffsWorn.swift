@@ -11,7 +11,7 @@ public struct EarMuffsWorn: RealAsset {
     public static let tags = ["prop", "headwear", "worn", "workshop", "plastic", "metal"]
     public static let budget = 9_600
     public static let author = "hunter"
-    public static let preview = PreviewHint(azimuth: 38, elevation: 12, distance: 0.5, ground: false, studio: true)
+    public static let preview = PreviewHint(azimuth: 38, elevation: 12, distance: 1.0, ground: false, studio: true)
 
     /// Cup outline (m): height Y, width Z (depth front-to-back when worn).
     public var cupSize = V2(0.082, 0.066)

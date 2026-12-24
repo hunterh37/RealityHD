@@ -107,7 +107,7 @@ Check every state with `swift run -q realityhd states <id>` (live rig) and `swif
 4. ShaderGraph change (RealKit/ShaderGraph.swift): `swift run -q realityhd shaders` loads all 256 variants.
 
 Visual check flags: `--az --el --dist` camera, `--sky morning|midday|afternoon|golden`, `--lod n`,
-`--pbr` (PhysicallyBasedMaterial path), `--fog 0`, `--no-ground`, `--w --h`, `--seed n`.
+`--pbr` (PhysicallyBasedMaterial path), `--fog 0`, `--no-ground`, `--no-sky` (plain background), `--w --h`, `--seed n`.
 Per-asset defaults: `static let preview = PreviewHint(...)`.
 
 ## Conventions

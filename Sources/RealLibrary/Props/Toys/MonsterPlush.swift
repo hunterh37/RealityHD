@@ -11,7 +11,7 @@ public struct MonsterPlush: RealAsset {
     public static let tags = ["prop", "toy", "handheld"]
     public static let budget = 14_950
     public static let author = "realityhd"
-    public static let preview = PreviewHint(azimuth: 12, elevation: -4, distance: 0.55, studio: true)
+    public static let preview = PreviewHint(azimuth: 12, elevation: -4, distance: 1.0, studio: true)
 
     /// Fur base color (sRGB hex, pastel tan). Apps recolor the plush by changing this.
     public var furColor: UInt32 = 0xD8BC96

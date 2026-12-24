@@ -29,10 +29,20 @@
     "gold trim"
   ],
   "references": [],
-  "size": [8.0, 3.7, 14.0],
+  "size": [
+    8.0,
+    3.7,
+    14.0
+  ],
   "style": "modern fighter, smooth lofted fuselage, thin swept delta wings, glossy blue paint with gold trim, glass bubble canopy, titanium nozzles",
-  "summary": "14 m twin-tail delta-wing fighter: lofted fuselage, airfoil delta wings, canted twin tails, glass canopy, intakes, afterburner nozzle petals and plume, blue and gold livery.",
-  "tags": ["prop", "vehicle", "aerospace", "outdoor", "articulated"],
+  "summary": "Fighter jet, 14 m: blue and gold twin-tail delta-wing fighter, glass canopy, intakes, afterburner nozzles and plume, deflecting flaps.",
+  "tags": [
+    "prop",
+    "vehicle",
+    "aerospace",
+    "outdoor",
+    "articulated"
+  ],
   "theme": "Aerospace",
   "threshold": 0.85,
   "tolerance": 0.08

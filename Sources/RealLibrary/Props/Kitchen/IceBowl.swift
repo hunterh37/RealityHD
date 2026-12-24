@@ -7,7 +7,7 @@ public struct IceBowl: RealAsset {
     public static let id = "ice-bowl"
     public static let summary = "Ice bowl, 28 cm: thick-rimmed clear glass bowl, water to 80 percent, a dozen bevelled frosted ice cubes bobbing."
     public static let tags = ["prop", "kitchen", "drink"]
-    public static let budget = 30_000
+    public static let budget = 38_000
     public static let author = "realityhd"
     public static let preview = PreviewHint(azimuth: 25, elevation: 32, distance: 0.9, studio: true)
 

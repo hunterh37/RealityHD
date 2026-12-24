@@ -31,10 +31,21 @@
     "brass stern lanterns with emissive glass"
   ],
   "references": [],
-  "size": [13.4, 31.2, 30.2],
+  "size": [
+    13.4,
+    31.2,
+    30.2
+  ],
   "style": "17th century Spanish or English galleon, weathered oak planking, canvas sails, tarred rigging, gilded figurehead and brass lanterns",
-  "summary": "17th century galleon, 28 m: planked hull with open gunports and cannons, three masts with set and furled canvas sails, tarred rigging, stern castle, figurehead and lit lanterns.",
-  "tags": ["prop", "vehicle", "boat", "harbor", "wood", "fabric"],
+  "summary": "17th century galleon: planked hull with gunports and cannons, three masts, canvas sails, rigging, stern cabin, gilded figurehead, brass lanterns.",
+  "tags": [
+    "prop",
+    "vehicle",
+    "boat",
+    "harbor",
+    "wood",
+    "fabric"
+  ],
   "theme": "Boats",
   "threshold": 0.85,
   "tolerance": 0.15

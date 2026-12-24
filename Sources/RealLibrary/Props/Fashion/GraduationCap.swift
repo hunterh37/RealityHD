@@ -12,7 +12,7 @@ public struct GraduationCap: RealAnchored {
     public static let tags = ["prop", "fashion", "apparel", "handheld", "graduation", "headwear"]
     public static let budget = 16_000
     public static let author = "realityhd"
-    public static let preview = PreviewHint(azimuth: 32, elevation: 26, distance: 0.62, studio: true)
+    public static let preview = PreviewHint(azimuth: 32, elevation: 26, distance: 1.0, studio: true)
 
     /// Board side and thickness (m).
     public var boardSize: Float = 0.245

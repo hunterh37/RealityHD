@@ -1694,6 +1694,16 @@ public enum Props {
         GraduationGown.self,
         PoliceCruiser.self,
         SchoolBusInterior.self,
+        CarvedCorniceBracketPair.self,
+        CedarShakeGablePanel.self,
+        EncausticTileStoopRiser.self,
+        FlutedPilasterDoric.self,
+        StandingSeamCopperAwning.self,
+        BoardAndBattenWallPanel.self,
+        CastStoneDoorSurround.self,
+        Pistol9mm.self,
+        ATMMachine.self,
+        NoveltyHat.self,
         // realityhd:prop
     ]
 }

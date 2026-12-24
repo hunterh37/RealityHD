@@ -11,9 +11,9 @@ public struct SchoolBusInterior: RealArticulated {
     public static let id = "school-bus-interior"
     public static let summary = "School bus interior at 1:1: ten rows of green vinyl bench seats, chrome rails, yellow panels, window frames, ceiling tubes, folding door and stop arm."
     public static let tags = ["prop", "vehicle", "interior", "vinyl", "metal", "articulated"]
-    public static let budget = 24_000
+    public static let budget = 40_000
     public static let author = "realityhd"
-    public static let preview = PreviewHint(azimuth: 160, elevation: 12, distance: 4.5, studio: true)
+    public static let preview = PreviewHint(azimuth: 160, elevation: 12, distance: 1.0, studio: true)
 
     public static let halfLength: Float = 6.5
     public static let rowPitch: Float = 1.2

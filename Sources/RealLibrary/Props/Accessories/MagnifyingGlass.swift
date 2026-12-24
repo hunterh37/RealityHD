@@ -10,7 +10,7 @@ public struct MagnifyingGlass: RealAsset {
     public static let tags = ["prop", "tool", "handheld", "glass", "metal"]
     public static let budget = 15_000
     public static let author = "realityhd"
-    public static let preview = PreviewHint(azimuth: 24, elevation: 10, distance: 0.55, studio: true)
+    public static let preview = PreviewHint(azimuth: 25, elevation: 14, distance: 1.0, ground: false, studio: true)
 
     /// Rim and ferrule metal.
     public var chrome: MaterialKey = "metal.chrome"

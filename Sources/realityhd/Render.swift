@@ -17,6 +17,8 @@ struct RenderOptions {
     var deltaTime = 0.0166
     var eye: SIMD3<Float>?, at: SIMD3<Float>?
     var studio = false
+    /// Draw the sky behind the asset; lighting is the same either way.
+    var skybox = true
     var skyGiven = false
     var state: String?
     var fov: Float = 40
@@ -43,7 +45,7 @@ struct RenderOptions {
         if let v = a.opt("--fog").flatMap(Float.init) { fog = v }
         sunLux = a.opt("--sun").flatMap(Float.init); iblExposure = a.opt("--ibl").flatMap(Float.init)
         deltaTime = Double(a.opt("--dt") ?? "0.0166") ?? 0.0166
-        pbr = a.flag("--pbr"); if a.flag("--no-ground") { ground = false }
+        pbr = a.flag("--pbr"); if a.flag("--no-ground") { ground = false }; if a.flag("--no-sky") { skybox = false }
         eye = v3("--eye"); at = v3("--at")
     }
 }
@@ -64,7 +66,7 @@ func render(_ id: String, to out: String, _ o: RenderOptions) async throws -> St
     if let v = o.iblExposure { sky.iblExposure = v }
     var interior = scene?.lighting.interior
     if let v = o.iblExposure, interior != nil { interior!.exposure = v }
-    let env = try RealEnvironment(sky, skybox: true, interior: interior)
+    let env = try RealEnvironment(sky, skybox: o.skybox, interior: interior)
     let preview = try RealPreview(environment: env)
     let root = Entity()
     if let scene {

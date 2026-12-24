@@ -9,7 +9,7 @@ public struct JudgeGavel: RealAsset {
     public static let tags = ["prop", "office", "wood", "handheld"]
     public static let budget = 10000
     public static let author = "realityhd"
-    public static let preview = PreviewHint(azimuth: 35, elevation: 22, distance: 0.7, studio: true)
+    public static let preview = PreviewHint(azimuth: 35, elevation: 22, distance: 1.0, studio: true)
 
     /// Head wood.
     public var headWood: MaterialKey = "wood.walnut"

@@ -9,11 +9,11 @@ import Foundation
 /// inlaid on the outer face.
 public struct PearSmartGlasses: RealAsset {
     public static let id = "pear-smart-glasses"
-    public static let summary = "2026 concept smart glasses, 15 cm wide: satin titanium squircle frame, waveguide lenses with a lit display patch, camera and depth sensor pods, silicone nose pads and battery temples with a pear mark."
+    public static let summary = "2026 concept smart glasses, 15 cm wide: satin titanium squircle frame, waveguide lenses with a lit display patch, camera and depth sensor pods."
     public static let tags = ["prop", "electronics", "glass", "metal", "headwear", "worn"]
-    public static let budget = 14_000
+    public static let budget = 18_000
     public static let author = "realityhd"
-    public static let preview = PreviewHint(azimuth: 26, elevation: 12, distance: 0.42, studio: true)
+    public static let preview = PreviewHint(azimuth: 26, elevation: 12, distance: 1.0, studio: true)
 
     /// Frame metal.
     public var frame: MaterialKey = "metal.titanium-satin"

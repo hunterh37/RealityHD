@@ -10,7 +10,7 @@ public struct BallCapWorn: RealAsset {
     public static let tags = ["prop", "headwear", "worn", "fabric", "sports"]
     public static let budget = 12500
     public static let author = "realityhd"
-    public static let preview = PreviewHint(azimuth: 40, elevation: 20, distance: 0.8, ground: false, studio: true)
+    public static let preview = PreviewHint(azimuth: 40, elevation: 20, distance: 1.0, ground: false, studio: true)
 
     /// Twill colour (sRGB hex).
     public var color: UInt32 = 0x1F3358

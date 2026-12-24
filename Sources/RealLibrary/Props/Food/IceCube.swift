@@ -8,7 +8,7 @@ public struct IceCube: RealAsset {
     public static let id = "ice-cube"
     public static let summary = "Ice cube, 2.5 cm: clear rounded body with melted edges, cloudy core and trapped air bubbles, wet and glossy."
     public static let tags = ["prop", "food", "kitchen", "handheld", "glass"]
-    public static let budget = 12_000
+    public static let budget = 14_000
     public static let author = "realityhd"
     public static let preview = PreviewHint(azimuth: 32, elevation: 26, distance: 1.3, studio: true)
 

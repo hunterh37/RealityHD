@@ -16,7 +16,7 @@ public struct ScullingShell: RealArticulated {
     public static let tags = ["prop", "vehicle", "boat", "river", "sports", "articulated"]
     public static let budget = 14000
     public static let author = "realityhd"
-    public static let preview = PreviewHint(azimuth: 38, elevation: 24, distance: 0.8)
+    public static let preview = PreviewHint(azimuth: 38, elevation: 24, distance: 1.0)
 
     /// Hull length (m), bow toward +Z.
     public var length: Float = 17.0

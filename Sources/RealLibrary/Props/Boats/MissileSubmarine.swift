@@ -11,8 +11,8 @@ import Foundation
 /// `prop` 0...1 (propeller turns one full revolution).
 public struct MissileSubmarine: RealArticulated {
     public static let id = "missile-submarine"
-    public static let summary = "84 m missile submarine with wet black hull, red boot topping, sail, folding planes, rudders, shrouded propeller, 12 hatch doors and joints hatch, planes, periscope, prop."
-    public static let tags = ["prop", "vehicle", "boat", "submarine", "military", "marine", "outdoor", "articulated"]
+    public static let summary = "84 m missile submarine with wet black hull, red boot topping, sail, folding planes, rudders, shrouded propeller, 12 hatch doors and joints hatch, planes."
+    public static let tags = ["prop", "vehicle", "boat", "submarine", "military", "marine", "outdoor", "articulated", "centered-origin"]
     public static let budget = 14_000
     public static let author = "realityhd"
     public static let preview = PreviewHint(azimuth: 50, elevation: 10, distance: 1.0, studio: true)

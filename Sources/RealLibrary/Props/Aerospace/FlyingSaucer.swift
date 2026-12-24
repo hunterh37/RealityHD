@@ -8,8 +8,8 @@ import Foundation
 public struct FlyingSaucer: RealArticulated {
     public static let id = "flying-saucer"
     public static let summary = "46 m flying saucer with glass dome, 24 port lights, emissive tractor lens, rotating 12 pod collar, spire and joints spin, beam, tilt, pods."
-    public static let tags = ["prop", "aerospace", "ufo", "alien", "vehicle", "articulated"]
-    public static let budget = 14_000
+    public static let tags = ["prop", "aerospace", "ufo", "alien", "vehicle", "articulated", "centered-origin"]
+    public static let budget = 25_000
     public static let author = "realityhd"
     public static let preview = PreviewHint(azimuth: 30, elevation: 18, distance: 1.1, studio: true)
 

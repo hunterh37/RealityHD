@@ -10,7 +10,7 @@ public struct Boombox: RealAsset {
     public static let tags = ["prop", "audio", "handheld", "electronics"]
     public static let budget = 15_000
     public static let author = "realityhd"
-    public static let preview = PreviewHint(azimuth: 28, elevation: 16, distance: 1.7, studio: true)
+    public static let preview = PreviewHint(azimuth: 28, elevation: 16, distance: 1.0, studio: true)
 
     /// Body plastic, chrome trim, cone paper, rubber, smoked window.
     public var body: MaterialKey = "plastic.gloss:121214"

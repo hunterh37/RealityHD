@@ -9,8 +9,8 @@ import Foundation
 public struct SkyCastle: RealArticulated {
     public static let id = "sky-castle"
     public static let summary = "70 m floating rock island with grass crown, 5 tower castle, waterfalls, glowing crystal core, flags and joints bob, crystal, flags, roots."
-    public static let tags = ["prop", "fantasy", "castle", "floating", "scene", "outdoor", "articulated"]
-    public static let budget = 14_000
+    public static let tags = ["prop", "fantasy", "castle", "floating", "scene", "outdoor", "articulated", "centered-origin"]
+    public static let budget = 17_000
     public static let author = "realityhd"
     public static let preview = PreviewHint(azimuth: 30, elevation: 8, distance: 1.4, studio: true)
 

@@ -9,8 +9,8 @@ import Foundation
 /// yaw 25 degrees about +Y, positive turns toward +X).
 public struct OrbitalSatellite: RealArticulated {
     public static let id = "orbital-satellite"
-    public static let summary = "14 m weapons satellite with gold foil bus, two 18 m folding solar wings, 4 m dish, telescoping barrel with emissive coil rings and joints wings, barrel, charge, aim."
-    public static let tags = ["prop", "aerospace", "space", "satellite", "weapon", "articulated"]
+    public static let summary = "14 m weapons satellite with gold foil bus, two 18 m folding solar wings, 4 m dish, telescoping barrel with emissive coil rings and joints wings, barrel, charge."
+    public static let tags = ["prop", "aerospace", "space", "satellite", "weapon", "articulated", "centered-origin"]
     public static let budget = 14_000
     public static let author = "realityhd"
     public static let preview = PreviewHint(azimuth: 38, elevation: 16, distance: 1.1, studio: true)

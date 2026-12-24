@@ -10,7 +10,7 @@ public struct Basketball: RealAsset {
     public static let tags = ["prop", "sports", "handheld", "leather"]
     public static let budget = 14_000
     public static let author = "realityhd"
-    public static let preview = PreviewHint(azimuth: 30, elevation: 38, distance: 0.6, studio: true)
+    public static let preview = PreviewHint(azimuth: 30, elevation: 38, distance: 1.0, studio: true)
 
     /// Ball radius (m). Size 7 is 75 cm around.
     public var radius: Float = 0.12

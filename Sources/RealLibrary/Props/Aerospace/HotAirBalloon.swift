@@ -13,7 +13,7 @@ public struct HotAirBalloon: RealArticulated {
     public static let id = "hot-air-balloon"
     public static let summary = "Hot air balloon, 25 m: 24-gore pear envelope with seam tapes, crown and skirt, wicker basket, burner frame with flame, tanks and ropes."
     public static let tags = ["prop", "vehicle", "aerospace", "outdoor", "articulated"]
-    public static let budget = 14_000
+    public static let budget = 15_000
     public static let author = "realityhd"
     public static let preview = PreviewHint(azimuth: 35, elevation: 8, distance: 1.0, studio: true)
 

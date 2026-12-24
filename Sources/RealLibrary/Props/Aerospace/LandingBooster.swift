@@ -11,7 +11,7 @@ public struct LandingBooster: RealArticulated {
     public static let id = "landing-booster"
     public static let summary = "47 m landing booster with white tank, black interstage, grid fins, folding legs, 9 engine bells and joints legs, fins, engine, gimbal."
     public static let tags = ["prop", "aerospace", "rocket", "booster", "outdoor", "articulated"]
-    public static let budget = 24_000
+    public static let budget = 26_000
     public static let author = "realityhd"
     public static let preview = PreviewHint(azimuth: 35, elevation: 10, distance: 1.1, studio: true)
 

@@ -10,7 +10,7 @@ import Foundation
 public struct MoonWolf: RealArticulated {
     public static let id = "moon-wolf"
     public static let summary = "30 m moon wolf with silver-grey tufted fur, charcoal saddle, long muzzle with hinged jaw, bushy tail, amber eyes and joints howl, walk, eye, tail."
-    public static let tags = ["prop", "animal", "creature", "wolf", "monster", "night", "outdoor", "articulated"]
+    public static let tags = ["prop", "animal", "creature", "wolf", "monster", "night", "outdoor", "articulated", "centered-origin"]
     public static let budget = 14_000
     public static let author = "realityhd"
     public static let preview = PreviewHint(azimuth: 55, elevation: 8, distance: 1.2, studio: true)

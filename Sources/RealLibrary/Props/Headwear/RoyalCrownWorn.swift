@@ -11,7 +11,7 @@ public struct RoyalCrownWorn: RealAsset {
     public static let tags = ["prop", "headwear", "worn", "jewelry", "crown", "royal", "metal", "fabric", "party"]
     public static let budget = 170_000
     public static let author = "realityhd"
-    public static let preview = PreviewHint(azimuth: 24, elevation: 16, distance: 0.5, ground: false, studio: true)
+    public static let preview = PreviewHint(azimuth: 24, elevation: 16, distance: 1.0, ground: false, studio: true)
 
     public var gold: MaterialKey = "metal.gold-jewelry"
     public var ruby: MaterialKey = "gem.ruby"

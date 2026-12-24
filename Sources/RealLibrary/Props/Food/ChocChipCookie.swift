@@ -10,7 +10,7 @@ public struct ChocChipCookie: RealAsset {
     public static let tags = ["prop", "food", "kitchen", "handheld"]
     public static let budget = 12_500
     public static let author = "realityhd"
-    public static let preview = PreviewHint(azimuth: 30, elevation: 40, distance: 0.4, studio: true)
+    public static let preview = PreviewHint(azimuth: 30, elevation: 40, distance: 1.0, studio: true)
 
     /// Diameter (m) and thickness at the center (m).
     public var diameter: Float = 0.09

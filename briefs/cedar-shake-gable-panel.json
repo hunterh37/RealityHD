@@ -1,0 +1,44 @@
+{
+  "budget": 14000,
+  "id": "cedar-shake-gable-panel",
+  "kind": "prop",
+  "materials": [
+    "metal.galvanized-aged",
+    "metal.screw-zinc",
+    "wood.cedar-weathered",
+    "wood.charred",
+    "wood.pine-aged",
+    "wood.plywood",
+    "wood.walnut",
+    "wood.weathered"
+  ],
+  "name": "Cedar shake gable panel",
+  "notes": "",
+  "parts": [
+    "coursed shakes",
+    "starter course",
+    "rake boards",
+    "band board",
+    "nail heads",
+    "plywood backer",
+    "zinc drip cap"
+  ],
+  "references": [],
+  "size": [
+    2.0,
+    1.2,
+    0.05
+  ],
+  "style": "architectural facade customizer, Craftsman",
+  "summary": "Cedar shake gable panel, 2.0 x 1.2 m: coursed tapered shakes, double starter, rake boards, band board.",
+  "tags": [
+    "prop",
+    "architecture",
+    "facade",
+    "trim",
+    "wood"
+  ],
+  "theme": "Facade",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

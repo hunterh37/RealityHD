@@ -10,7 +10,7 @@ public struct MascotBoxy: RealAsset {
     public static let tags = ["prop", "plastic", "handheld"]
     public static let budget = 40000
     public static let author = "realityhd"
-    public static let preview = PreviewHint(azimuth: 25, elevation: 8, distance: 2.4, studio: true)
+    public static let preview = PreviewHint(azimuth: 25, elevation: 8, distance: 1.0, studio: true)
 
     /// Head, ribbon, torso, belt, glove, sneaker, visor and eye colors.
     public var head: UInt32 = 0x8C54FF

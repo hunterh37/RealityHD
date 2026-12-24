@@ -9,7 +9,7 @@ public struct Pinwheel: RealAsset {
     public static let tags = ["prop", "paper", "handheld", "playground", "decor"]
     public static let budget = 10_000
     public static let author = "realityhd"
-    public static let preview = PreviewHint(azimuth: 24, elevation: 10, distance: 1.6, studio: true)
+    public static let preview = PreviewHint(azimuth: 24, elevation: 10, distance: 1.0, studio: true)
 
     /// Vane stripe colors (hex) and paper material.
     public var colorA: String = "D9262E"

@@ -9,8 +9,8 @@ import Foundation
 /// `lights` 0...1 (portholes, windows, lamps and point lights switch on at 0.5) and `boats` 0...1 (lifeboats swing out 25 degrees).
 public struct OceanLiner: RealArticulated {
     public static let id = "ocean-liner"
-    public static let summary = "90 m four-funnel ocean liner: black hull with red boot topping, white superstructure, buff funnels, masts, 16 lifeboats, lit portholes and joints list, trim, lights, boats."
-    public static let tags = ["prop", "vehicle", "boat", "ship", "outdoor", "articulated"]
+    public static let summary = "90 m four-funnel ocean liner: black hull with red boot topping, white superstructure, buff funnels, masts, 16 lifeboats, lit portholes and joints list, trim."
+    public static let tags = ["prop", "vehicle", "boat", "ship", "outdoor", "articulated", "centered-origin"]
     public static let budget = 14_000
     public static let author = "realityhd"
     public static let preview = PreviewHint(azimuth: 40, elevation: 12, distance: 1.2, studio: true)

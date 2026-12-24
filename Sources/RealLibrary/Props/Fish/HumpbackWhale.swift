@@ -10,7 +10,7 @@ import Foundation
 public struct HumpbackWhale: RealArticulated {
     public static let id = "humpback-whale"
     public static let summary = "14 m humpback whale with slate wet skin, white throat pleats, tubercles, barnacles, scalloped flippers, serrated fluke and joints tail, flipper, jaw."
-    public static let tags = ["prop", "animal", "marine", "outdoor", "articulated"]
+    public static let tags = ["prop", "animal", "marine", "outdoor", "articulated", "centered-origin"]
     public static let budget = 14_000
     public static let author = "realityhd"
     public static let preview = PreviewHint(azimuth: 50, elevation: 12, distance: 1.0, studio: true)

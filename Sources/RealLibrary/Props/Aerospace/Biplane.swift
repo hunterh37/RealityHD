@@ -10,9 +10,9 @@ import Foundation
 /// (exhaust pipes and their point light switch to emissive at 0.5).
 public struct Biplane: RealArticulated {
     public static let id = "biplane"
-    public static let summary = "9 m open-cockpit biplane: red and cream fabric wings with rib relief, struts and wires, radial engine, wooden propeller, pilot with scarf and joints prop, roll, pitch, smoke."
-    public static let tags = ["prop", "vehicle", "aerospace", "aircraft", "vintage", "outdoor", "articulated"]
-    public static let budget = 14_000
+    public static let summary = "9 m open-cockpit biplane: red and cream fabric wings with rib relief, struts and wires, radial engine, wooden propeller, pilot with scarf and joints prop, roll."
+    public static let tags = ["prop", "vehicle", "aerospace", "aircraft", "vintage", "outdoor", "articulated", "centered-origin"]
+    public static let budget = 15_000
     public static let author = "realityhd"
     public static let preview = PreviewHint(azimuth: 38, elevation: 14, distance: 1.1, studio: true)
 

@@ -9,7 +9,7 @@ import Foundation
 /// Knob `neon` selects the emissive key for the glow part (library emissive keys carry no hex tint).
 public struct HoverSpeeder: RealArticulated {
     public static let id = "hover-speeder"
-    public static let summary = "Hover speeder, 3.2 m: gunmetal and chrome hover bike with glass canopy, twin ducted fans, glowing belly ring, neon strips, flaring fins and joints fans, tilt, glow, fins."
+    public static let summary = "Hover speeder, 3.2 m: gunmetal and chrome hover bike with glass canopy, twin ducted fans, glowing belly ring, neon strips, flaring fins and joints fans, tilt."
     public static let tags = ["prop", "vehicle", "aerospace", "scifi", "outdoor", "articulated"]
     public static let budget = 14_000
     public static let author = "realityhd"

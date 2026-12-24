@@ -10,7 +10,7 @@ public struct Lectern: RealAsset {
     public static let tags = ["prop", "office", "furniture", "wood", "interior"]
     public static let budget = 12000
     public static let author = "realityhd"
-    public static let preview = PreviewHint(azimuth: 30, elevation: 14, distance: 3.0, studio: true)
+    public static let preview = PreviewHint(azimuth: 30, elevation: 14, distance: 1.0, studio: true)
 
     /// Veneer for the cabinet.
     public var wood: MaterialKey = "wood.veneer-walnut"

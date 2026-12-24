@@ -8,7 +8,7 @@ public struct TopHatWorn: RealAsset {
     public static let id = "top-hat-worn"
     public static let summary = "White silk top hat in worn pose: tall flared crown, rolled flat top, side-curled brim, grosgrain band, sweatband."
     public static let tags = ["prop", "headwear", "worn", "fabric", "leather"]
-    public static let budget = 12500
+    public static let budget = 15_000
     public static let author = "realityhd"
     public static let preview = PreviewHint(azimuth: 36, elevation: 18, distance: 1.0, ground: false, studio: true)
 

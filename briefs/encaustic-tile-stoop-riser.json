@@ -1,0 +1,42 @@
+{
+  "budget": 12000,
+  "id": "encaustic-tile-stoop-riser",
+  "kind": "prop",
+  "materials": [
+    "stone.limestone-sooted",
+    "ceramic.terracotta",
+    "ceramic.cobalt",
+    "ceramic.bisque",
+    "ceramic.stoneware"
+  ],
+  "name": "Encaustic tile stoop riser",
+  "notes": "",
+  "parts": [
+    "stone tread",
+    "rounded nosing",
+    "patterned riser tiles",
+    "border band",
+    "grout joints",
+    "cracked tile",
+    "back skirt"
+  ],
+  "references": [],
+  "size": [
+    1.5,
+    0.18,
+    0.3
+  ],
+  "style": "architectural facade customizer, Victorian",
+  "summary": "Encaustic tile stoop riser, 1.5 m: ten patterned tiles in grout, border band, stone tread with nosing, one cracked tile.",
+  "tags": [
+    "prop",
+    "architecture",
+    "facade",
+    "trim",
+    "stone",
+    "decor"
+  ],
+  "theme": "Facade",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

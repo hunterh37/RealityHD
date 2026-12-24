@@ -49,7 +49,7 @@ public struct PopcornBucket: RealAsset {
         var rng = SeededRNG(seed: seed)
         let stripes = 20
         let ringN = [5, 3, 2], rings = [6, 4, 3]
-        let subs = [3, 2, 2], count = [150, 100, 70]
+        let subs = [2, 1, 1], count = [150, 100, 70]
         var levels: [Model] = []
         for l in 0..<3 {
             var m = Model(name: Self.id)

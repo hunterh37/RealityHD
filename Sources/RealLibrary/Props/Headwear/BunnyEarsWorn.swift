@@ -9,7 +9,7 @@ public struct BunnyEarsWorn: RealAsset {
     public static let tags = ["prop", "headwear", "worn", "fabric", "party", "fun"]
     public static let budget = 7_000
     public static let author = "realityhd"
-    public static let preview = PreviewHint(azimuth: 26, elevation: 14, distance: 0.52, ground: false, studio: true)
+    public static let preview = PreviewHint(azimuth: 26, elevation: 14, distance: 1.0, ground: false, studio: true)
 
     public init() {}
 
@@ -36,7 +36,7 @@ public struct BunnyEarsWorn: RealAsset {
         let hang = (0...8).map { k -> V3 in let t = Float(k) / 8; return anchor + V3(0.006 * sin(t * 4), -0.055 * t, 0) }
         m.add(Prim.tube(hang, radii: hang.map { _ in 0.0014 }, sides: 6, seamTile: 0.04, material: "metal.chrome"))
         m.add(Prim.superellipsoid(V3(0.006, 0.018, 0.006), exponent: 2.2, subdivisions: 8, material: "plastic.matte:FB8C00"), Xform(translation: anchor + V3(0, -0.065, 0)))
-        m.add(Prim.sphere(radius: 0.0045, segments: 8, material: "nature.bark:66BB6A"), Xform(translation: anchor + V3(0, -0.048, 0)))
+        m.add(Prim.sphere(radius: 0.0045, segments: 8, material: "plastic.matte:66BB6A"), Xform(translation: anchor + V3(0, -0.048, 0)))
         _ = rng.float()
         return LODModel(m)
     }

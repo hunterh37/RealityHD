@@ -9,7 +9,7 @@ public struct DroneQuad: RealArticulated {
     public static let id = "drone-quad"
     public static let summary = "Carbon-fibre quadcopter, 0.85 m span: four arms with motors, 10 in props, gimbal camera, skids and an emissive LED ring with joints spin, tilt, led."
     public static let tags = ["prop", "vehicle", "aerospace", "drone", "gadget", "articulated"]
-    public static let budget = 14_000
+    public static let budget = 24_000
     public static let author = "realityhd"
     public static let preview = PreviewHint(azimuth: 35, elevation: 22, distance: 1.1, studio: true)
 

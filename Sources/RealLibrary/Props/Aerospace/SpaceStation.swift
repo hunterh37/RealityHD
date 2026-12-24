@@ -9,7 +9,7 @@ import Foundation
 public struct SpaceStation: RealArticulated {
     public static let id = "space-station"
     public static let summary = "Space station, 109 m: box truss, 8 gold-foil cell solar wings, 4 radiators, 6 modules, 2 capsules, cupola; track and dock joints."
-    public static let tags = ["prop", "vehicle", "aerospace", "outdoor", "articulated"]
+    public static let tags = ["prop", "vehicle", "aerospace", "outdoor", "articulated", "centered-origin"]
     public static let budget = 14_000
     public static let author = "realityhd"
     public static let preview = PreviewHint(azimuth: 35, elevation: 18, distance: 1.0, studio: true)
