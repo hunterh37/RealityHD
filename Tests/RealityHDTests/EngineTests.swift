@@ -27,6 +27,18 @@ import RealKit
         #expect(u.contains("ND_transformpoint_vector3"), "jitter hashes the instance origin")
     }
 
+    @Test func growFlagReadsGrowthInputsOnlyWhenOn() {
+        var o = RealShaderOptions()
+        o.wind = true
+        #expect(!RealShaderGraph.usda(o).contains("</Root/RealSurface.inputs:GrowthHeight>"))
+        o.grow = true
+        let u = RealShaderGraph.usda(o)
+        #expect(u.contains("</Root/RealSurface.inputs:Growth>") && u.contains("</Root/RealSurface.inputs:GrowthHeight>"))
+        #expect(u.contains("ND_smoothstep_float") && u.contains("realitykit:vertex.connect"))
+        o.wind = false
+        #expect(RealShaderGraph.usda(o).contains("realitykit:vertex.connect"), "grow works without wind")
+    }
+
     @Test func wetFlagDrivesRoughnessAndAlbedoFromWetness() {
         var o = RealShaderOptions()
         o.wet = true

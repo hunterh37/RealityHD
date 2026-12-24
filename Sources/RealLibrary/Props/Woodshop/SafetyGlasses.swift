@@ -7,7 +7,7 @@ import Foundation
 /// blocks at the shield ends, 145 mm yellow temples tapering to a ribbed ear bend. Story detail: sawdust
 /// caught on the brow bar. Front faces +Z.
 /// Rig: `temple-right` (+X side) and `temple-left` hinge about Y at the hinge blocks; 0 = open.
-/// States `folded` (default, right folds first, left over it) and `open`.
+/// States `open` (default, worn pose) and `folded` (right folds first, left over it).
 public struct SafetyGlasses: RealArticulated {
     public static let id = "safety-glasses"
     public static let summary = "Wraparound clear polycarbonate safety glasses: one-piece shield with side shields, brow bar, rubber nose pad, hinged yellow temples."
@@ -208,6 +208,7 @@ public struct SafetyGlasses: RealArticulated {
         }
         groundAO(&rig, height: 0.02, floor: 0.65)
         rig.states = [RigState("folded", ["temple-right": foldAngles.x, "temple-left": foldAngles.y]), RigState("open")]
+        rig.defaultState = "open"
         return rig
     }
 }

@@ -1,0 +1,17 @@
+{
+  "budget" : 14000,
+  "id" : "humpback-whale",
+  "kind" : "prop",
+  "materials" : ["plastic.gloss", "stone.limestone", "fish.eye-dark", "fish.mouth"],
+  "name" : "Humpback whale",
+  "notes" : "Adult humpback, 14 m, head +Z, up +Y dorsal, origin at centre of mass. Joints tail -1...1 (spine bend into fluke pitch), flipper -1...1 (both pectorals sweep), jaw 0...1.",
+  "parts" : ["dark slate wet-skin back with dorsal hump", "white throat pleats (longitudinal grooves) to the navel", "head tubercles on rostrum and jaw", "barnacle patches on chin and flipper edges", "4.6 m pectoral flippers with scalloped leading edge", "4.5 m fluke with serrated trailing edge", "articulated lower jaw"],
+  "references" : [],
+  "size" : [6.65, 3.55, 14.0],
+  "style" : "Adult humpback surfacing, glossy wet slate skin with clearcoat, white ventral pleats and flippers, scarred barnacle-crusted chin.",
+  "summary" : "14 m humpback whale with slate wet skin, white throat pleats, tubercles, barnacles, scalloped flippers, serrated fluke and joints tail, flipper, jaw.",
+  "tags" : ["prop", "animal", "marine", "outdoor", "articulated"],
+  "theme" : "Fish",
+  "threshold" : 0.85,
+  "tolerance" : 0.15
+}

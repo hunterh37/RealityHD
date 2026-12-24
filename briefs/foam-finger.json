@@ -1,0 +1,34 @@
+{
+  "budget": 15000,
+  "id": "foam-finger",
+  "kind": "prop",
+  "materials": [
+    "foam.eva"
+  ],
+  "name": "Foam Finger",
+  "notes": "Front (curled fingers) +Z, thumb +X, cuff opening at y = 0.",
+  "parts": [
+    "foam mitt",
+    "pointing index finger",
+    "curled fingers",
+    "thumb",
+    "cuff",
+    "printed bands"
+  ],
+  "references": [],
+  "size": [
+    0.271,
+    0.445,
+    0.184
+  ],
+  "style": "stadium souvenir, new",
+  "summary": "Foam finger, 45 cm: red foam mitt, tall pointing index, curled fingers, thumb, white cuff with blue printed bands.",
+  "tags": [
+    "prop",
+    "sports",
+    "handheld"
+  ],
+  "theme": "Sports",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

@@ -1,0 +1,37 @@
+{
+  "budget": 13000,
+  "id": "pineapple-wedge",
+  "kind": "prop",
+  "materials": [
+    "food.lemon-flesh",
+    "food.lemon",
+    "food.lemon-pith",
+    "glass.clear"
+  ],
+  "name": "Pineapple wedge",
+  "notes": "",
+  "parts": [
+    "flesh slab",
+    "rind shell",
+    "diamond scales",
+    "core point",
+    "radial fibers",
+    "juice beads"
+  ],
+  "references": [],
+  "size": [
+    0.06,
+    0.025,
+    0.06
+  ],
+  "style": "fruit still life, macro",
+  "summary": "Pineapple wedge, 6 cm radius: scaled rind, fibrous glossy flesh on the cut face, pale core point and juice beads.",
+  "tags": [
+    "prop",
+    "food",
+    "handheld"
+  ],
+  "theme": "Food",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

@@ -1,0 +1,36 @@
+{
+  "budget": 10000,
+  "id": "magnifying-glass",
+  "kind": "prop",
+  "materials": [
+    "glass.tinted",
+    "metal.chrome",
+    "wood.walnut"
+  ],
+  "name": "Magnifying glass",
+  "notes": "",
+  "parts": [
+    "lens",
+    "chrome rim",
+    "ferrule",
+    "wood handle"
+  ],
+  "references": [],
+  "size": [
+    0.104,
+    0.202,
+    0.026
+  ],
+  "style": "Classic detective glass, polished",
+  "summary": "Handheld detective magnifying glass: chrome rim ring, convex tinted glass lens, turned wood handle.",
+  "tags": [
+    "prop",
+    "tool",
+    "handheld",
+    "glass",
+    "metal"
+  ],
+  "theme": "Accessories",
+  "threshold": 0.85,
+  "tolerance": 0.08
+}

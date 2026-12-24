@@ -1,0 +1,35 @@
+{
+  "budget": 30000,
+  "id": "ice-bowl",
+  "kind": "prop",
+  "materials": [
+    "glass.clear",
+    "glass.water-clear",
+    "glass.ice",
+    "ice.cloud"
+  ],
+  "name": "Ice bowl",
+  "notes": "",
+  "parts": [
+    "bowl",
+    "rim",
+    "water",
+    "ice cubes"
+  ],
+  "references": [],
+  "size": [
+    0.28,
+    0.14,
+    0.28
+  ],
+  "style": "clear glass, frosted cubes, studio lit",
+  "summary": "Ice bowl, 28 cm: thick-rimmed clear glass bowl, water to 80 percent, a dozen bevelled frosted ice cubes bobbing.",
+  "tags": [
+    "prop",
+    "kitchen",
+    "drink"
+  ],
+  "theme": "Kitchen",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

@@ -25,6 +25,8 @@ public enum AssetTag {
         "medical", "surgical", "hospital", "handheld",
         // video FX props held in the hand
         "fx",
+        // meme set 7: seasonal decor and podium gear
+        "halloween", "speaker",
         // ceiling-mounted: authored in place below a ceiling at y = mount height; y = 0 is the floor under it
         "ceiling",
         // RealityHD 6: kitchen and cooking
@@ -59,6 +61,8 @@ public enum AssetTag {
         "datacenter", "cooling", "semiconductor", "chiplab", "micro-scale", "solar", "space", "tableware",
         "datacenter", "cooling", "semiconductor", "chiplab", "micro-scale", "solar", "space",
         "pantry",
+        // headwear: hats and helmets authored in the worn pose (origin at the head opening centre, front +Z)
+        "headwear", "worn",
     ])
 
     /// Scene tags: any vocabulary tag plus these.

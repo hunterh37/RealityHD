@@ -1,0 +1,17 @@
+{
+  "budget": 15000,
+  "id": "pillar-candle",
+  "kind": "prop",
+  "materials": ["wax.pillar", "wax.melt", "plastic.matte"],
+  "name": "Pillar candle",
+  "notes": "Base at y = 0, no flame; attach flame and light at the wick tip (PillarCandle.wickTop).",
+  "parts": ["wax body", "burned rim", "melt pool", "wick", "drips"],
+  "references": [],
+  "size": [0.076, 0.15, 0.076],
+  "style": "photoreal home decor",
+  "summary": "Cream pillar candle, 7.6 x 15 cm: translucent poured wax, burned-down rim, glossy melt pool, charred wick and cooled drips.",
+  "tags": ["prop", "decor", "light", "handheld"],
+  "theme": "Home",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

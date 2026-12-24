@@ -1,0 +1,37 @@
+{
+  "budget": 12000,
+  "id": "tissue-box",
+  "kind": "prop",
+  "materials": [
+    "paper.sheet:6FB7D9",
+    "plastic.matte:F4F6F8",
+    "paper.sheet:FFFFFF"
+  ],
+  "name": "Tissue Box",
+  "notes": "",
+  "parts": [
+    "cardboard box",
+    "oval opening",
+    "plastic film window",
+    "pulled tissue",
+    "fold creases"
+  ],
+  "references": [],
+  "size": [
+    0.24,
+    0.12,
+    0.12
+  ],
+  "style": "cardboard packaging",
+  "summary": "Tissue box, 24 x 12 x 12 cm: printed cardboard cube with oval opening, plastic film window, pulled tissue with soft folds.",
+  "tags": [
+    "prop",
+    "paper",
+    "plastic",
+    "handheld",
+    "interior"
+  ],
+  "theme": "Bathroom",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

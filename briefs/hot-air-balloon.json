@@ -1,0 +1,17 @@
+{
+  "budget" : 14000,
+  "id" : "hot-air-balloon",
+  "kind" : "prop",
+  "materials" : ["fabric.nylon:C8102E", "fabric.nylon:F2F0EA", "fabric.nylon:2B2A2D", "wicker.willow", "leather.tan", "metal.stainless", "metal.painted:C9C7BF", "metal.brass", "plastic.black", "fabric.webbing", "emissive.flame"],
+  "name" : "Hot air balloon",
+  "notes" : "Origin at basket floor centre, up +Y, basket front +Z. Joints burner 0...1 (valve lever), sway -1...1 (basket swings +-6 deg about Z). Flame part is fixed; scale it in the lens.",
+  "parts" : ["pear-shaped envelope of 24 alternating gores with scalloped panels", "vertical seam tapes", "dark crown cap", "dark skirt skirt around the mouth", "square wicker basket with leather rim", "four-post stainless burner frame with coil burner and valve", "two propane tanks with hoses", "four rope bundles to the skirt", "blue-orange flame cone"],
+  "references" : [],
+  "size" : [16.3, 25.4, 16.3],
+  "style" : "Modern sport balloon, clean ripstop nylon, lightly weathered wicker and leather, scorch-dark skirt.",
+  "summary" : "Hot air balloon, 25 m: 24-gore pear envelope with seam tapes, crown and skirt, wicker basket, burner frame with flame, tanks and ropes.",
+  "tags" : ["prop", "vehicle", "aerospace", "outdoor", "articulated"],
+  "theme" : "Aerospace",
+  "threshold" : 0.85,
+  "tolerance" : 0.1
+}

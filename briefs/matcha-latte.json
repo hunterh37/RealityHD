@@ -1,0 +1,17 @@
+{
+  "budget": 14000,
+  "id": "matcha-latte",
+  "kind": "prop",
+  "materials": ["plastic.cup-clear", "food.matcha-milk", "food.matcha-foam", "ice.clear", "plastic.gloss"],
+  "name": "Matcha latte",
+  "notes": "Upright, y = 0 at the cup base, straw tip at about 0.17 m.",
+  "parts": ["clear cup", "domed lid", "straw", "green milk", "foam", "ice cubes"],
+  "references": [],
+  "size": [0.098, 0.17, 0.098],
+  "style": "photoreal food",
+  "summary": "Iced matcha latte, 17 cm tall: clear tapered plastic cup with domed lid and green straw, green milk, foam top and ice cubes.",
+  "tags": ["prop", "food", "handheld", "plastic", "glass"],
+  "theme": "Food",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

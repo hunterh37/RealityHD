@@ -1,0 +1,17 @@
+{
+  "budget": 12000,
+  "id": "tablet-computer",
+  "kind": "prop",
+  "materials": ["metal.anodized", "screen.off", "screen.ui", "plastic.black", "plastic.matte", "plastic.gloss"],
+  "name": "Tablet computer",
+  "notes": "Display states off and on; on adds a point light.",
+  "parts": ["unibody", "front glass", "display", "buttons", "USB-C port", "speaker slots", "front camera"],
+  "references": [],
+  "size": [0.2476, 0.0053, 0.1775],
+  "style": "photoreal consumer electronics",
+  "summary": "11-inch aluminum tablet, 5.3 mm: rolled-edge unibody, black glass bezel, front camera, buttons, USB-C port and an off/on display.",
+  "tags": ["prop", "electronics", "handheld", "metal", "articulated"],
+  "theme": "Office",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

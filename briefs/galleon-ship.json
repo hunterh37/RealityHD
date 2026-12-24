@@ -1,0 +1,41 @@
+{
+  "budget": 22000,
+  "id": "galleon-ship",
+  "kind": "prop",
+  "materials": [
+    "wood.pine-aged",
+    "wood.mahogany",
+    "wood.oak",
+    "wood.pole-pine",
+    "wood.charred",
+    "fabric.canvas",
+    "fabric.burlap",
+    "metal.cast-iron",
+    "metal.brass-aged",
+    "metal.gold-leaf",
+    "emissive.warm"
+  ],
+  "name": "Galleon ship",
+  "notes": "Origin at hull centre X/Z, keel at y = 0 (library convention); waterline at y = 2.4. Bow +Z. No articulation.",
+  "parts": [
+    "planked hull with tumblehome, three wales and open gunports",
+    "cannons in the gunports",
+    "main deck with bulwarks, rail cap and hatch",
+    "stern castle cabin with transom windows",
+    "forecastle",
+    "three masts with tops, topmasts and topgallants",
+    "set billowed square sails and a lateen mizzen",
+    "furled topgallant and spritsail bundles",
+    "shrouds with ratlines, stays, backstays and lifts",
+    "bowsprit, stem and gilded lion figurehead",
+    "brass stern lanterns with emissive glass"
+  ],
+  "references": [],
+  "size": [13.4, 31.2, 30.2],
+  "style": "17th century Spanish or English galleon, weathered oak planking, canvas sails, tarred rigging, gilded figurehead and brass lanterns",
+  "summary": "17th century galleon, 28 m: planked hull with open gunports and cannons, three masts with set and furled canvas sails, tarred rigging, stern castle, figurehead and lit lanterns.",
+  "tags": ["prop", "vehicle", "boat", "harbor", "wood", "fabric"],
+  "theme": "Boats",
+  "threshold": 0.85,
+  "tolerance": 0.15
+}

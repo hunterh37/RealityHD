@@ -1,0 +1,38 @@
+{
+  "budget": 14000,
+  "id": "blister-card",
+  "kind": "prop",
+  "materials": [
+    "paper.sheet:D8262E",
+    "paper.sheet:F4EFE2",
+    "plastic.clear"
+  ],
+  "name": "Blister Card",
+  "notes": "",
+  "parts": [
+    "cardboard card",
+    "hang hole",
+    "clear plastic dome",
+    "face cavity",
+    "molded slots",
+    "heat-seal flange"
+  ],
+  "references": [],
+  "size": [
+    0.2,
+    0.3,
+    0.055
+  ],
+  "style": "retail packaging",
+  "summary": "Blister card, 20 x 30 cm: printed cardboard backing, clear vacuum-formed dome with head-size cavity, hang hole, molded accessory slots.",
+  "tags": [
+    "prop",
+    "paper",
+    "plastic",
+    "handheld",
+    "interior"
+  ],
+  "theme": "Toys",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

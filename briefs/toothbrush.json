@@ -1,0 +1,37 @@
+{
+  "budget": 14900,
+  "id": "toothbrush",
+  "kind": "prop",
+  "materials": [
+    "plastic.gloss",
+    "rubber.silicone",
+    "plastic.matte"
+  ],
+  "name": "Toothbrush",
+  "notes": "",
+  "parts": [
+    "handle",
+    "rubber grip",
+    "neck",
+    "head",
+    "bristle tufts"
+  ],
+  "references": [],
+  "size": [
+    0.19,
+    0.02,
+    0.0165
+  ],
+  "style": "bathroom",
+  "summary": "Toothbrush, 19 cm: blue plastic handle, rubber grip, angled neck, paddle head with 44 nylon bristle tufts.",
+  "tags": [
+    "prop",
+    "plastic",
+    "rubber",
+    "handheld",
+    "interior"
+  ],
+  "theme": "Bathroom",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

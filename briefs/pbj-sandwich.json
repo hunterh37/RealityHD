@@ -1,0 +1,17 @@
+{
+  "budget": 15000,
+  "id": "pbj-sandwich",
+  "kind": "prop",
+  "materials": ["food.bread-crumb", "food.bread-crust", "food.peanut-butter", "food.grape-jelly"],
+  "name": "PB&J sandwich",
+  "notes": "Uncut, top slice offset 3 degrees, fillings squeeze out past the crust.",
+  "parts": ["bottom slice", "peanut butter layer", "jelly layer", "top slice"],
+  "references": [],
+  "size": [0.19, 0.042, 0.12],
+  "style": "photoreal home kitchen food",
+  "summary": "Peanut butter and jelly sandwich, 19 x 12 x 4.2 cm: two sourdough slices, textured peanut butter and glossy grape jelly squeezing out the sides.",
+  "tags": ["prop", "food", "kitchen", "handheld"],
+  "theme": "Food",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}
