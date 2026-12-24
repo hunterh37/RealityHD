@@ -166,12 +166,12 @@ public extension MaterialLibrary {
         o.append(spec("food.ginger-flesh", .radialFlesh, 0xF2D47A, 0xE6C25A, 0xD8B44A,
                       knobs: V4(5, 0.6, 0.35, 5), tile: 0.025, rough: 0.35, seed: 6703, normal: 0.5, clearcoat: 0.3))
         // Breads.
-        o.append(spec("food.bread-crust", .foodCrumb, 0x9A5A26, 0x5A2C10, 0xD8A060, ca: 0.6,
-                      knobs: V4(30, 0.7, 0.6, 3), tile: 0.05, rough: 0.6, seed: 6801, normal: 1.4, cooked: "food.bread-crust-toasted"))
+        o.append(spec("food.bread-crust", .foodCrumb, 0xA8602A, 0x4A220C, 0xD8A060, ca: 0.5,
+                      knobs: V4(30, 1.0, 0.55, 3), tile: 0.05, rough: 0.6, seed: 6801, normal: 1.4, cooked: "food.bread-crust-toasted"))
         o.append(spec("food.bread-crust-toasted", .foodCrumb, 0x6A3416, 0x2E1408, 0xA06A3A, ca: 0.5,
                       knobs: V4(30, 0.8, 0.6, 3), tile: 0.05, rough: 0.6, seed: 6802, normal: 1.4))
-        o.append(spec("food.bread-crumb", .foodCrumb, 0xEEE0C2, 0x9C8460, 0xFFF8E6, ca: 0.4,
-                      knobs: V4(14, 0.0, 0.85, 3), tile: 0.06, rough: 0.85, seed: 6803, normal: 2.4, cooked: "food.bread-toast"))
+        o.append(spec("food.bread-crumb", .foodCrumb, 0xE9D4A6, 0xA27A3E, 0xFFF4DA, ca: 0.3,
+                      knobs: V4(20, 0.7, 0.85, 3), tile: 0.09, rough: 0.85, seed: 6803, normal: 1.6, cooked: "food.bread-toast"))
         o.append(spec("food.bread-toast", .foodCrumb, 0xD8A058, 0x8A5420, 0xF0CC8A, ca: 0.5,
                       knobs: V4(14, 0.6, 0.85, 3), tile: 0.06, rough: 0.85, seed: 6804, normal: 2.4))
         o.append(spec("food.bun-crust", .foodCrumb, 0xC2782E, 0x8A4A18, 0xF0C080, ca: 0.4,
@@ -210,6 +210,10 @@ public extension MaterialLibrary {
                       normal: 0.3, clearcoat: 0.6, cooked: "food.cream-reduced"))
         o.append(fill("food.cream-reduced", 0xF0E2BE, 0xD8C494, 0xFAF0D8, knobs: V4(30, 0, 0.4, 0.2), tile: 0.08, rough: 0.15, seed: 4206,
                       normal: 0.5, clearcoat: 0.5))
+        o.append(fill("food.peanut-butter", 0x6E4422, 0x472A12, 0x9A6A38, knobs: V4(40, 0, 1.0, 0.04), tile: 0.05, rough: 0.35, seed: 4231,
+                      normal: 2.0, clearcoat: 0.2))
+        o.append(fill("food.grape-jelly", 0x5C0A2E, 0x2A0418, 0xC0305A, knobs: V4(30, 0, 0.5, 0.12), tile: 0.08, rough: 0.1, seed: 4232,
+                      normal: 0.25, clearcoat: 1))
         o.append(fill("food.soy-sauce", 0x2A0E04, 0x160602, 0x5A2A10, knobs: V4(30, 0, 0.2, 0), tile: 0.08, rough: 0.04, seed: 4207,
                       normal: 0.2, clearcoat: 1))
         o.append(fill("food.stock", 0xB8862E, 0x8A5A1A, 0xE8C070, knobs: V4(30, 0, 0.3, 0.05), tile: 0.08, rough: 0.04, seed: 4208,

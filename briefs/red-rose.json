@@ -1,0 +1,37 @@
+{
+  "budget": 16500,
+  "id": "red-rose",
+  "kind": "prop",
+  "materials": [
+    "plant.stem",
+    "leaf.plain",
+    "flower.petal"
+  ],
+  "name": "Red rose",
+  "notes": "",
+  "parts": [
+    "stem",
+    "thorns",
+    "leaves",
+    "sepals",
+    "petals"
+  ],
+  "references": [],
+  "size": [
+    0.099,
+    0.362,
+    0.115
+  ],
+  "style": "long stem rose",
+  "summary": "Red rose, 35 cm stem: thorns, two three-leaflet leaves, sepals, 37 layered velvet petals.",
+  "tags": [
+    "prop",
+    "flower",
+    "plant",
+    "handheld",
+    "decor"
+  ],
+  "theme": "Flowers",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

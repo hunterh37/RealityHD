@@ -1,0 +1,40 @@
+{
+  "budget": 14000,
+  "id": "rubber-duck",
+  "kind": "prop",
+  "materials": [
+    "plastic.gloss:F7C01A",
+    "plastic.gloss:E0A410",
+    "plastic.gloss:F26A10",
+    "plastic.gloss:0B0B0C"
+  ],
+  "name": "Rubber duck",
+  "notes": "1.0 m bath duck scaled for river scenes. squeak squashes the upper shell down 0.052 m (about 10 percent of the 0.46 m shell, rim widens to read as XZ bulge); tilt yaws the head 25 degrees. No scale joints exist in Rig, so the squash is a slide.",
+  "parts": [
+    "inflated lower body",
+    "upper shell",
+    "raised seam lip",
+    "upturned tail",
+    "round head",
+    "upper beak",
+    "lower beak",
+    "bead eyes"
+  ],
+  "references": [],
+  "size": [
+    0.58,
+    0.84,
+    1.0
+  ],
+  "style": "classic yellow vinyl bath duck, smooth inflated surface, glossy clearcoat, orange beak, black glossy bead eyes, subtle darker seam, clean new condition",
+  "summary": "Rubber duck, 1.0 m: glossy yellow vinyl lofted body and head, orange two-part beak, black bead eyes, seam lip, upturned tail; squeak and tilt joints.",
+  "tags": [
+    "prop",
+    "toy",
+    "outdoor",
+    "articulated"
+  ],
+  "theme": "Toys",
+  "threshold": 0.85,
+  "tolerance": 0.15
+}

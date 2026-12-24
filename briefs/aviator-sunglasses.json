@@ -1,0 +1,17 @@
+{
+  "budget": 15000,
+  "id": "aviator-sunglasses",
+  "kind": "prop",
+  "materials": ["metal.gold", "plastic.gloss", "glass.aviator-light", "glass.aviator-dark", "plastic.translucent"],
+  "name": "Aviator sunglasses",
+  "notes": "Standing as worn: lenses face +Z, temples run back along -Z, y = 0 at the temple tips.",
+  "parts": ["wire rims", "gradient lenses", "double bridge", "nose pads", "hinges", "temples", "temple sleeves"],
+  "references": [],
+  "size": [0.142, 0.052, 0.1355],
+  "style": "photoreal accessory",
+  "summary": "Aviator sunglasses, 14 cm wide: gold wire frame, double bridge, nose pads, acetate temple tips and gradient tinted teardrop lenses.",
+  "tags": ["prop", "handheld", "metal", "glass", "decor"],
+  "theme": "Accessories",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

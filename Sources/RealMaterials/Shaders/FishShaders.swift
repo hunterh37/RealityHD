@@ -59,6 +59,14 @@ float fi_pattern(int pat, float t, float v, FaRes r, uint sd) {
         float spot = (1.0 - smoothstep(0.10, 0.20, w.x)) * step(0.45, w.z);
         return spot * (1.0 - smoothstep(0.45, 0.6, t)) * smoothstep(0.04, 0.12, t) * (1.0 - smoothstep(0.9, 0.97, v));
     }
+    if (pat == 8) {
+        // Rainbow trout: dense small black spots over the back and upper flank, thinning toward the belly, spots continue to the tail.
+        float4 w = worley(float2(t * 0.5, v), int2(34, 64), sd + 43u, 0.9);
+        float spot = (1.0 - smoothstep(0.09, 0.17, w.x)) * step(0.35, w.z);
+        float4 w2 = worley(float2(t * 0.5, v), int2(70, 120), sd + 47u, 0.9);
+        float fine = (1.0 - smoothstep(0.07, 0.14, w2.x)) * step(0.5, w2.z) * 0.8;
+        return max(spot, fine) * (1.0 - smoothstep(0.50, 0.66, t + n * 0.05)) * smoothstep(0.02, 0.07, t) * (1.0 - smoothstep(0.93, 0.98, v));
+    }
     if (pat == 7) {
         // Flathead: irregular marbled mottling.
         float m = fbm(float2(t * 0.5, v), int2(6, 18), 5, sd + 51u);
@@ -84,6 +92,16 @@ S fishSkin(float2 uv, constant RFParams &P) {
     float pm = fi_pattern(pat, t, v, r, sd);
     if (pm >= 2.0) c = mix(c, P.colorC.rgb, saturate(pm - 2.0) * strength);
     else c = mix(c, P.colorC.rgb, pm * strength);
+    if (pat == 8) {
+        // Pink-red lateral stripe along the mid flank, fading toward the tail, with a pale rim above and below.
+        float sy = t - 0.40 - 0.02 * (1.0 - v) - n * 0.03;
+        float stripe = (1.0 - smoothstep(0.035, 0.075, fabs(sy))) * smoothstep(0.08, 0.35, v) * (1.0 - smoothstep(0.80, 0.86, v));
+        float hue = 0.5 + 0.5 * fbm(float2(t * 0.5, v), int2(2, 12), 3, sd + 13u);
+        float3 pink = mix(float3(0.62, 0.12, 0.14), float3(0.82, 0.32, 0.34), hue);
+        c = mix(c, pink, stripe * 0.9);
+        float halo = (1.0 - smoothstep(0.075, 0.12, fabs(sy))) * (1.0 - stripe);
+        c = mix(c, c * 1.25 + 0.04, halo * 0.45 * smoothstep(0.08, 0.35, v));
+    }
     // Lateral line: a faint pale dotted line following the upper flank.
     float ll = 1.0 - smoothstep(0.004, 0.012, fabs(t - 0.36 - 0.04 * (1.0 - v)));
     float dots = scaled ? smoothstep(0.2, 0.6, 1.0 - r.al) : 0.5 + 0.5 * sin(v * 420.0);

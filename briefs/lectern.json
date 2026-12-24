@@ -1,0 +1,41 @@
+{
+  "budget": 12000,
+  "id": "lectern",
+  "kind": "prop",
+  "materials": [
+    "wood.mahogany",
+    "wood.walnut",
+    "metal.chrome",
+    "metal.painted"
+  ],
+  "name": "Lectern",
+  "notes": "Written by sibling agent; brief reset to match Props/Office/Lectern.swift.",
+  "parts": [
+    "plinth",
+    "tapered column",
+    "front panel",
+    "top block",
+    "sloped desk",
+    "book lip",
+    "mic flange",
+    "gooseneck"
+  ],
+  "references": [],
+  "size": [
+    0.62,
+    1.1,
+    0.52
+  ],
+  "style": "hardwood podium",
+  "summary": "Floor lectern 1.3 m with mic: walnut veneer column, plinth, sloped reading top with lip, brass plaque, chrome gooseneck microphone.",
+  "tags": [
+    "prop",
+    "office",
+    "furniture",
+    "wood",
+    "interior"
+  ],
+  "theme": "Office",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

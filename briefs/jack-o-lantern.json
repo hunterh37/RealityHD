@@ -1,0 +1,17 @@
+{
+  "budget": 32000,
+  "id": "jack-o-lantern",
+  "kind": "prop",
+  "materials": ["plastic.matte", "plant.stem", "emissive.warm"],
+  "name": "Jack-o-lantern",
+  "notes": "Face on +Z. Inner emissive shell is the glow slot (material key `glow`).",
+  "parts": ["ribbed gourd", "stem", "calyx", "tendril", "eyes", "nose", "jagged mouth", "cut walls", "inner glow shell"],
+  "references": [],
+  "size": [0.30, 0.30, 0.28],
+  "style": "carved halloween pumpkin",
+  "summary": "Jack-o'-lantern, 30 cm: ribbed carved gourd, curved stem, tendril, cut eyes, nose and jagged mouth, inner emissive glow.",
+  "tags": ["prop", "halloween", "decor", "handheld"],
+  "theme": "Decor",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

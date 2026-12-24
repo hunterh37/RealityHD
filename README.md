@@ -21,6 +21,7 @@ every PBR texture is synthesized on the GPU.
 - [Demo app](#demo-app)
 - [Usage](#usage)
 - [Gallery](#gallery)
+- [New this season](#new-this-season-october-to-december-2026)
 - [Performance](#performance)
 - [Command-line tool](#command-line-tool) (3.0 agent loop)
 - [Interiors and articulated assets](#interiors-and-articulated-assets-40) (4.0)
@@ -256,6 +257,26 @@ Material keys accept a hex tint: `"metal.painted:1F4E8C"`. All keys are listed i
 [CATALOG.md](CATALOG.md).
 
 ## Gallery
+
+### New this season (October to December 2026)
+
+![Recent RealityHD assets](docs/new-2026-q4.jpg)
+
+A selection of assets added since October. The table lists the December catch-up: 104 assets built for single projects and now in the library. Load any of them with `RealityHD.entity("<id>")`.
+
+| Group | Assets |
+|---|---|
+| Aircraft and space | `biplane` `fighter-jet` `hot-air-balloon` `zeppelin-airship` `rescue-helicopter` `drone-quad` `hover-speeder` `flying-saucer` `landing-booster` `orbital-satellite` `space-station` |
+| Ships and vehicles | `galleon-ship` `ocean-liner` `missile-submarine` `sculling-shell` `police-cruiser` `school-bus-interior` |
+| Creatures | `kraken` `sandworm` `moon-wolf` `humpback-whale` `rainbow-trout` `sky-castle` `mascot-boxy` `mascot-pip` `monster-plush` |
+| Worn headwear | `fedora-worn` `top-hat-worn` `ball-cap-worn` `hard-hat-worn` `batting-helmet-worn` `ear-muffs-worn` `royal-crown-worn` `princess-tiara-worn` `snow-tiara-worn` `flower-crown-worn` `bunny-ears-worn` `bee-antennae-worn` `jester-bells-worn` `party-cone-hat-worn` `tinfoil-crown-worn` `novelty-hat` |
+| Eyewear | `aviator-sunglasses` `pear-smart-glasses` `monocle` and twelve `sunglasses-*` styles |
+| Fashion | `graduation-cap` `graduation-gown` `designer-handbag` `baseball-cap` `propeller-beanie` `sweatband` |
+| Food and drink | `matcha-latte` `popcorn-bucket` `choc-chip-cookie` `pbj-sandwich` `pineapple-wedge` `ice-bowl` `ice-cube` |
+| Party and fairground | `carousel` `ferris-wheel` `disco-ball` `jack-o-lantern` `party-blower` `pinwheel` `foam-finger` `rubber-duck` `blister-card` |
+| Handheld and effects | `energy-blade` `magic-wand` `neon-microphone` `sparkler` `magnifying-glass` `judge-gavel` `pistol-9mm` |
+| Home, office and retail | `atm-machine` `lectern` `tablet-computer` `easel` `pedestal-fan` `pillar-candle` `boombox` `service-bell` `basketball` `red-rose` `tumbleweed` |
+| Facade parts | `fluted-pilaster-doric` `cast-stone-door-surround` `carved-cornice-bracket-pair` `standing-seam-copper-awning` `cedar-shake-gable-panel` `board-and-batten-wall-panel` `encaustic-tile-stoop-riser` |
 
 ### Scenes
 

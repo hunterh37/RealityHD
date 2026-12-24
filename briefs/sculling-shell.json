@@ -1,0 +1,17 @@
+{
+  "budget" : 14000,
+  "id" : "sculling-shell",
+  "kind" : "prop",
+  "materials" : ["plastic.gloss", "composite.carbon", "fabric.nylon", "plastic.matte", "plastic.black", "metal.steel"],
+  "name" : "Eight-person sculling shell",
+  "notes" : "Octuple scull: 8 rowers, 16 sculls of 3.7 m, coxswain in the stern. Bow +Z. Rest pose is the catch. Joints stroke (0 catch to 1 finish) and recover (0 drive, 1 recovery, feathers blades).",
+  "parts" : ["glossy team-color hull with carbon interior, rail and decks", "8 sliding seats on tracks", "8 rowers with torso, arms and legs", "carbon riggers with pins and oarlocks", "16 carbon sculls with painted blades", "coxswain", "footstretchers and shoes"],
+  "references" : [],
+  "size" : [4.4, 1.01, 17.0],
+  "style" : "Head of the Charles racing eight, glossy clearcoated team-color hull, carbon fittings, race-clean.",
+  "summary" : "17 m eight-rower sculling shell with 16 sculls, sliding seats, articulated rowers and a coxswain.",
+  "tags" : ["prop", "vehicle", "boat", "river", "sports", "articulated"],
+  "theme" : "Boats",
+  "threshold" : 0.85,
+  "tolerance" : 0.08
+}

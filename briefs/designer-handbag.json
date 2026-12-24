@@ -1,0 +1,17 @@
+{
+  "budget": 16500,
+  "id": "designer-handbag",
+  "kind": "prop",
+  "materials": ["leather.quilted", "metal.gold"],
+  "name": "Designer handbag",
+  "notes": "Upright, y = 0 at the base, front faces +Z. Chain strap arches over the top.",
+  "parts": ["quilted body", "front flap", "turn-lock", "D-rings", "chain strap", "shoulder pad", "corner studs"],
+  "references": [],
+  "size": [0.28, 0.355, 0.103],
+  "style": "photoreal accessory",
+  "summary": "Designer handbag, 28 cm wide: diamond-quilted clearcoat leather body, front flap with gold turn-lock, gold chain strap arch, D-rings and corner studs.",
+  "tags": ["prop", "leather", "metal", "handheld", "decor"],
+  "theme": "Fashion",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

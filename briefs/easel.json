@@ -1,0 +1,23 @@
+{
+  "budget": 10000,
+  "id": "easel",
+  "kind": "prop",
+  "materials": [],
+  "name": "Easel",
+  "notes": "",
+  "parts": [],
+  "references": [],
+  "size": [
+    0,
+    0,
+    0
+  ],
+  "style": "TODO: era, condition, finish",
+  "summary": "A-frame beech studio easel 1.7 m tall with three legs, adjustable ledge and a blank 60x80 cm gesso canvas facing +Z.",
+  "tags": [
+    "prop"
+  ],
+  "theme": "Studio",
+  "threshold": 0.85,
+  "tolerance": 0.08
+}

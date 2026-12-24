@@ -1,0 +1,40 @@
+{
+  "budget": 9000,
+  "id": "carved-cornice-bracket-pair",
+  "kind": "prop",
+  "materials": [
+    "wood.painted-exterior",
+    "wood.painted-shaker-worn",
+    "metal.screw-zinc"
+  ],
+  "name": "Carved cornice bracket pair",
+  "notes": "",
+  "parts": [
+    "scroll bracket body",
+    "raised face panel",
+    "volute",
+    "acorn pendant",
+    "top bearing block",
+    "back plate",
+    "screws"
+  ],
+  "references": [],
+  "size": [
+    0.5,
+    0.6,
+    0.3
+  ],
+  "style": "architectural facade customizer, Italianate",
+  "summary": "Pair of carved Italianate cornice brackets, 0.5 m: scrolled profile, raised panel, volute, acorn pendant.",
+  "tags": [
+    "prop",
+    "architecture",
+    "facade",
+    "trim",
+    "decor",
+    "wood"
+  ],
+  "theme": "Facade",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

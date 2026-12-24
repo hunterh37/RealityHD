@@ -27,6 +27,8 @@ public struct BattingHelmet: RealAsset {
     public var trim: MaterialKey = "rubber"
     /// true: flap on the left (right-handed batter); false: flap on the right.
     public var leftFlap: Bool = true
+    /// Worn pose: no ground settle, yaw or ground AO; origin at the centre of the opening at the ear line, front +Z.
+    public var worn: Bool = false
     public init() {}
 
     /// Rim depth below the ear line by azimuth (degrees, 0 = front, 90 = +X). Negative is above it.
@@ -154,6 +156,7 @@ public struct BattingHelmet: RealAsset {
                       Xform(translation: p - nn * 0.0011, rotation: rot * simd_quatf(angle: yaw, axis: .up)))
             }
         }
+        if worn { return m }
         // Settle on the ground: pick the roll/pitch with the lowest centre of mass.
         let probe = outer.positions + brim.positions
         let com = V3(0, cy + ay * 0.25, -0.01)

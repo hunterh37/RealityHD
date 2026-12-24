@@ -1,0 +1,34 @@
+{
+  "budget": 15000,
+  "id": "ice-cube",
+  "kind": "prop",
+  "materials": [
+    "ice.clear",
+    "ice.cloud"
+  ],
+  "name": "Ice cube",
+  "notes": "Lying on a face, y = 0 at the bottom, 2.5 cm.",
+  "parts": [
+    "clear body",
+    "cloudy core",
+    "air bubbles"
+  ],
+  "references": [],
+  "size": [
+    0.031,
+    0.025,
+    0.031
+  ],
+  "style": "photoreal kitchen",
+  "summary": "Ice cube, 2.5 cm: clear rounded body with melted edges, cloudy core and trapped air bubbles, wet and glossy.",
+  "tags": [
+    "prop",
+    "food",
+    "kitchen",
+    "handheld",
+    "glass"
+  ],
+  "theme": "Food",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

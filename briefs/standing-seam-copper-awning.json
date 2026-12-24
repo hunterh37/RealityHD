@@ -1,0 +1,42 @@
+{
+  "budget": 8000,
+  "id": "standing-seam-copper-awning",
+  "kind": "prop",
+  "materials": [
+    "metal.bolt-bright",
+    "metal.bronze-weathered",
+    "metal.copper",
+    "metal.copper-patina",
+    "metal.steel"
+  ],
+  "name": "Standing seam copper awning",
+  "notes": "",
+  "parts": [
+    "copper pans",
+    "standing seams",
+    "drip hem",
+    "tube frame",
+    "wall angle brackets",
+    "wall plate",
+    "bolts",
+    "end cheeks"
+  ],
+  "references": [],
+  "size": [
+    2.0,
+    0.5,
+    1.0
+  ],
+  "style": "architectural facade customizer, Contemporary",
+  "summary": "Standing-seam copper awning, 2.0 x 1.0 m: five pans with raised seams, rolled drip hem, tube frame, wall plate.",
+  "tags": [
+    "prop",
+    "architecture",
+    "facade",
+    "trim",
+    "metal"
+  ],
+  "theme": "Facade",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

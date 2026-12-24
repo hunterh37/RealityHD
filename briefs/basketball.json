@@ -1,0 +1,32 @@
+{
+  "budget": 10000,
+  "id": "basketball",
+  "kind": "prop",
+  "materials": [
+    "leather.tan",
+    "plastic.black"
+  ],
+  "name": "Basketball",
+  "notes": "",
+  "parts": [
+    "pebbled leather",
+    "channel seams"
+  ],
+  "references": [],
+  "size": [
+    0.24,
+    0.24,
+    0.24
+  ],
+  "style": "New, glossy-satin",
+  "summary": "Basketball, 24 cm: pebbled orange leather cover on a smooth cube-sphere, black channel seams (equator, meridian, two side arcs).",
+  "tags": [
+    "prop",
+    "sports",
+    "handheld",
+    "leather"
+  ],
+  "theme": "Sports",
+  "threshold": 0.85,
+  "tolerance": 0.08
+}

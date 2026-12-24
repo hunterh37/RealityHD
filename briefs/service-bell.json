@@ -1,0 +1,37 @@
+{
+  "budget": 10000,
+  "id": "service-bell",
+  "kind": "prop",
+  "materials": [
+    "metal.brass",
+    "metal.chrome",
+    "plastic.gloss"
+  ],
+  "name": "Service bell",
+  "notes": "",
+  "parts": [
+    "brass base",
+    "rubber feet",
+    "dome",
+    "rolled lip",
+    "collar",
+    "plunger button"
+  ],
+  "references": [],
+  "size": [
+    0.095,
+    0.07,
+    0.095
+  ],
+  "style": "hotel front desk",
+  "summary": "Desk service bell, 9.5 cm: polished brass dome and base, rolled lip, chrome plunger button, rubber feet.",
+  "tags": [
+    "prop",
+    "commercial",
+    "handheld",
+    "metal"
+  ],
+  "theme": "Commercial",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

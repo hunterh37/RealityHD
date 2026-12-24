@@ -81,6 +81,27 @@ public extension MaterialLibrary {
         MaterialSpec(key: "glass.ice", program: nil).with {
             $0.baseColor = V3(0.86, 0.92, 0.96); $0.roughness = 0.18; $0.specular = 0.6; $0.mode = .transparent; $0.opacity = 0.38; $0.twoSided = true
         },
+        // Aviator lens panes: light gradient base and dark upper band, grey-green G-15 style, high specular.
+        MaterialSpec(key: "glass.aviator-light", program: nil).with {
+            $0.baseColor = V3(0.05, 0.07, 0.055); $0.roughness = 0.02; $0.specular = 1; $0.clearcoat = 1; $0.mode = .transparent; $0.opacity = 0.62; $0.twoSided = true
+        },
+        MaterialSpec(key: "glass.aviator-dark", program: nil).with {
+            $0.baseColor = V3(0.035, 0.045, 0.038); $0.roughness = 0.015; $0.specular = 1; $0.clearcoat = 1; $0.mode = .transparent; $0.opacity = 0.78; $0.twoSided = true
+        },
+        // Pillar candle wax: cream, soft satin, back-lit translucency; the melt pool and drips are glossier and more clear.
+        MaterialSpec(key: "wax.pillar", program: nil).with {
+            $0.baseColor = V3(0.80, 0.70, 0.52); $0.roughness = 0.42; $0.specular = 0.5; $0.clearcoat = 0.18; $0.translucency = 0.55
+        },
+        MaterialSpec(key: "wax.melt", program: nil).with {
+            $0.baseColor = V3(0.86, 0.74, 0.50); $0.roughness = 0.1; $0.specular = 0.7; $0.clearcoat = 0.8; $0.translucency = 0.7
+        },
+        // Ice: clear wet shell and cloudy frozen core.
+        MaterialSpec(key: "ice.clear", program: nil).with {
+            $0.baseColor = V3(0.82, 0.92, 0.97); $0.roughness = 0.04; $0.specular = 0.9; $0.clearcoat = 1; $0.mode = .transparent; $0.opacity = 0.3; $0.twoSided = true
+        },
+        MaterialSpec(key: "ice.cloud", program: nil).with {
+            $0.baseColor = V3(0.9, 0.95, 0.98); $0.roughness = 0.5; $0.specular = 0.4; $0.mode = .transparent; $0.opacity = 0.28; $0.twoSided = true
+        },
         // Acid-etched (frosted) glass: privacy bands and partitions.
         MaterialSpec(key: "glass.frosted", program: nil).with {
             $0.baseColor = V3(0.9, 0.92, 0.92); $0.roughness = 0.45; $0.specular = 0.4; $0.mode = .transparent; $0.opacity = 0.7; $0.twoSided = true
@@ -166,6 +187,21 @@ public extension MaterialLibrary {
         MaterialSpec(key: "soil.potting", program: .pottingSoil).with {
             $0.colorA = linear(0x3A2A1E); $0.colorB = linear(0x5A3A24); $0.colorC = linear(0xD8D6D0)
             $0.knobs = V4(0.12, 0.3, 0.4, 150); $0.seed = 423; $0.tileSize = 0.3; $0.normalStrength = 3; $0.roughness = 0.9
+        },
+        // Quilted handbag leather: near-black glossy calfskin with a clearcoat.
+        MaterialSpec(key: "leather.quilted", program: .leather).with {
+            $0.colorA = linear(0x16120F); $0.colorB = linear(0x090706); $0.colorC = linear(0x3A322C)
+            $0.knobs = V4(140, 0.25, 0.4, 0.18); $0.seed = 1881; $0.tileSize = 0.12; $0.normalStrength = 0.8; $0.roughness = 0.34; $0.clearcoat = 0.45
+        },
+        // Matcha latte: opaque green milk, pale foam, clear PET cup.
+        MaterialSpec(key: "food.matcha-milk", program: nil).with {
+            $0.baseColor = V3(0.30, 0.45, 0.14); $0.roughness = 0.2; $0.specular = 0.5; $0.clearcoat = 0.5; $0.translucency = 0.25
+        },
+        MaterialSpec(key: "food.matcha-foam", program: nil).with {
+            $0.baseColor = V3(0.62, 0.72, 0.40); $0.roughness = 0.55; $0.specular = 0.3; $0.translucency = 0.3
+        },
+        MaterialSpec(key: "plastic.cup-clear", program: nil).with {
+            $0.baseColor = V3(0.9, 0.93, 0.94); $0.roughness = 0.05; $0.specular = 0.8; $0.clearcoat = 0.6; $0.mode = .transparent; $0.opacity = 0.2; $0.twoSided = true
         },
         // realityhd:material.office
     ]

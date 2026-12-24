@@ -53,6 +53,8 @@ import RealMaterials
         } else if t.tags.contains("terrain") {
             // Terrain tiles sit at grade y = 0; craters and basins cut below it.
             #expect(bb.min.y > -3 && bb.min.y < 0.2, "\(id): terrain base at y \(bb.min.y), expected within 3 m of grade")
+        } else if t.tags.contains("centered-origin") {
+            // Aircraft, ships and floating creatures: origin at the body centre or waterline.
         } else {
             #expect(bb.min.y > -0.6 && bb.min.y < 0.2, "\(id): base at y \(bb.min.y), expected ~0")
         }

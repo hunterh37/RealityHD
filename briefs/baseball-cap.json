@@ -1,0 +1,37 @@
+{
+  "budget": 15000,
+  "id": "baseball-cap",
+  "kind": "prop",
+  "materials": [
+    "fabric.wool",
+    "fabric.canvas",
+    "plastic.matte",
+    "metal.brass"
+  ],
+  "name": "Baseball Cap",
+  "notes": "",
+  "parts": [
+    "six panels",
+    "curved brim",
+    "button",
+    "eyelets",
+    "adjustable strap"
+  ],
+  "references": [],
+  "size": [
+    0.2,
+    0.12,
+    0.28
+  ],
+  "style": "navy twill, new",
+  "summary": "Six-panel baseball cap: puckered twill panels, seam piping, eyelets, button, curved brim, snap strap.",
+  "tags": [
+    "prop",
+    "fabric",
+    "sports",
+    "decor"
+  ],
+  "theme": "Fashion",
+  "threshold": 0.85,
+  "tolerance": 0.1
+}

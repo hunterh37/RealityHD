@@ -201,3 +201,10 @@ public enum Prim {
         return s
     }
 }
+
+public extension Prim {
+    /// Smooth sphere from a cube-sphere; `segments` maps to subdivisions (min 16 per face).
+    static func sphere(radius r: Float, segments: Int = 32, material: MaterialKey) -> Surface {
+        cubeSphere(subdivisions: max(16, segments), material: material) { $0 * r }
+    }
+}

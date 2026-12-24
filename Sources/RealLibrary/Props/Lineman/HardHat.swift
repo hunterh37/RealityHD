@@ -19,6 +19,8 @@ public struct HardHat: RealAsset, RealHandTool {
 
     /// Shell colour (sRGB hex).
     public var shellColor: UInt32 = 0xE4E2DC
+    /// Worn pose: front +Z (rear ratchet knob at -Z), +Y up, origin at the centre of the headband ring plane, no ground AO.
+    public var worn: Bool = false
     public init() {}
 
     public func build(seed: UInt64) -> LODModel {
@@ -69,7 +71,13 @@ public struct HardHat: RealAsset, RealHandTool {
             m.add(Prim.cylinder(radius: 0.016, height: 0.012, bevel: 0.003, segments: 20, material: black),
                   Xform(translation: V3(-0.1, 0.05, 0), rotation: simd_quatf(angle: .pi / 2, axis: V3(0, 0, 1))))
             _ = rng.float()
-            groundAO(&m, height: 0.08)
+            if worn {
+                // Long axis X -> Z (knob at -X ends up at -Z); headband ring centre (y 0.05) to the origin.
+                m = m.transformed(Xform(translation: V3(0, -0.05, 0)))
+                m = m.transformed(Xform(rotation: simd_quatf(angle: -.pi / 2, axis: V3(0, 1, 0))))
+            } else {
+                groundAO(&m, height: 0.08)
+            }
             levels.append(m)
         }
         return LODModel(levels: levels, switchDistances: [4])

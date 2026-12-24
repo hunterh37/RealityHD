@@ -1,0 +1,45 @@
+{
+  "budget": 14000,
+  "id": "space-station",
+  "kind": "prop",
+  "materials": [
+    "metal.painted:E4E6E8",
+    "metal.satin-aluminum",
+    "metal.anodized-black",
+    "solar.cell",
+    "insulation.foil-gold",
+    "thermal.radiator-white",
+    "mli.blanket",
+    "glass.cabin"
+  ],
+  "name": "Space station",
+  "notes": "Reference: ISS. 109 m truss along X, nadir -Y, flight +Z, origin at central module centre. Joints: track (-1...1, wings +-180 about X), dock (0...1, capsule1 12 m along +Z).",
+  "parts": [
+    "box truss with longerons and diagonals",
+    "8 gold-foil solar wings with cell grid",
+    "4 radiator panels",
+    "6 pressurized modules",
+    "2 docked capsules",
+    "cupola",
+    "rotary joints",
+    "berthing collars"
+  ],
+  "references": [],
+  "size": [
+    109.1,
+    76.18,
+    50.6
+  ],
+  "style": "Orbital outpost, white painted modules, gold Kapton wing backs, dark blue cells, clean with micrometeoroid-free finish",
+  "summary": "Space station, 109 m: box truss, 8 gold-foil cell solar wings, 4 radiators, 6 modules, 2 capsules, cupola; track and dock joints.",
+  "tags": [
+    "prop",
+    "vehicle",
+    "aerospace",
+    "outdoor",
+    "articulated"
+  ],
+  "theme": "Aerospace",
+  "threshold": 0.85,
+  "tolerance": 0.15
+}

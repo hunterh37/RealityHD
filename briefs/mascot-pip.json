@@ -1,0 +1,36 @@
+{
+  "budget": 12000,
+  "id": "mascot-pip",
+  "kind": "prop",
+  "materials": [
+    "plastic.gloss",
+    "plastic.gloss:FF3B5C"
+  ],
+  "name": "Pip party pet mascot",
+  "notes": "Friendzzy mascot",
+  "parts": [
+    "bean body",
+    "big glossy eyes",
+    "party hat",
+    "tiny arms",
+    "stub feet",
+    "tail"
+  ],
+  "references": [],
+  "size": [
+    0.765,
+    0.827,
+    0.585
+  ],
+  "style": "glossy vinyl toy",
+  "summary": "Pip, chunky party pet: glossy cherry bean body, big eyes, striped party hat, nub arms and feet.",
+  "tags": [
+    "prop",
+    "party",
+    "plastic",
+    "handheld"
+  ],
+  "theme": "Mascot",
+  "threshold": 0.85,
+  "tolerance": 0.08
+}

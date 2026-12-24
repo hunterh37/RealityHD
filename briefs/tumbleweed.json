@@ -1,0 +1,34 @@
+{
+  "budget": 14500,
+  "id": "tumbleweed",
+  "kind": "prop",
+  "materials": [
+    "wood.deadwood",
+    "straw.hay",
+    "bark.dead"
+  ],
+  "name": "Tumbleweed",
+  "notes": "",
+  "parts": [
+    "thick twigs",
+    "fine stems",
+    "dense knot core"
+  ],
+  "references": [],
+  "size": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "style": "western desert dressing",
+  "summary": "Tumbleweed, 0.5 m across: tangled ball of dry curved twigs, dense knotted core, fine loose outer stems.",
+  "tags": [
+    "prop",
+    "nature",
+    "plant",
+    "desert"
+  ],
+  "theme": "Desert",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

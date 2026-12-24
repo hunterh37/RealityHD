@@ -1,0 +1,17 @@
+{
+  "budget": 15000,
+  "id": "monocle",
+  "kind": "prop",
+  "materials": ["metal.gold", "glass.clear"],
+  "name": "Monocle",
+  "notes": "Lens faces +Z in the XY plane, y = 0 at the toggle bar, lens center at y = 0.205.",
+  "parts": ["glass lens", "gold bezel", "beaded edges", "eyelet", "chain", "toggle bar"],
+  "references": [],
+  "size": [0.047, 0.225, 0.010],
+  "style": "photoreal accessory",
+  "summary": "Monocle, 4.4 cm wide: biconvex glass lens, polished gold bezel with beaded edge, eyelet, drooping gold link chain and toggle bar.",
+  "tags": ["prop", "handheld", "metal", "glass", "decor"],
+  "theme": "Accessories",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

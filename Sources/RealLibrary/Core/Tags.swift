@@ -25,6 +25,10 @@ public enum AssetTag {
         "door", "window", "electronics", "book", "building", "articulated",
         // RealityHD 5: hospital interiors; `handheld` assets are grabbable by default
         "medical", "surgical", "hospital", "handheld",
+        // video FX props held in the hand
+        "fx",
+        // meme set 7: seasonal decor and podium gear
+        "halloween", "speaker",
         // ceiling-mounted: authored in place below a ceiling at y = mount height; y = 0 is the floor under it
         "ceiling",
         // RealityHD 6: kitchen and cooking
@@ -74,6 +78,10 @@ public enum AssetTag {
         "amusement", "coaster",
         // grocery: supermarket fixtures, packaged goods and produce
         "grocery",
+        // one-off project assets merged December 2026
+        "aircraft", "alien", "animal", "apparel", "audio", "booster", "castle", "crown", "drink", "drone", "entertainment", "eyewear", "fairground", "fashion", "floating", "fun", "gadget", "garment", "graduation", "helicopter", "ice", "lighting", "lights", "marine", "men", "military", "monster", "night", "party", "police", "rescue", "rocket", "royal", "satellite", "scene", "ship", "submarine", "sunglasses", "tiara", "toy", "ufo", "unisex", "vintage", "weapon", "winter", "wolf", "women",
+        // origin at the body centre or waterline instead of the base (aircraft, ships, floating creatures)
+        "centered-origin",
         // wearables: accessories authored in the worn pose on a body anchor (see briefs/wearables.md)
         "wearable", "worn", "jewelry", "headwear",
     ])

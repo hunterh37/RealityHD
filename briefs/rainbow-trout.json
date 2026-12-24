@@ -1,0 +1,36 @@
+{
+  "budget": 10000,
+  "id": "rainbow-trout",
+  "kind": "prop",
+  "materials": [
+    "fish.rainbow-trout-skin",
+    "fish.trout-fin",
+    "fish.eye-dark"
+  ],
+  "name": "Rainbow trout",
+  "notes": "",
+  "parts": [
+    "lofted body",
+    "pink lateral stripe",
+    "black spots",
+    "adipose fin",
+    "dorsal fin",
+    "caudal fin",
+    "gill cover",
+    "eye"
+  ],
+  "references": [],
+  "size": [
+    0.353,
+    0.119,
+    0.064
+  ],
+  "style": "photoreal fish",
+  "summary": "Rainbow trout (Oncorhynchus mykiss), 0.35 m: lofted spindle body, pink lateral stripe, black spots, adipose fin, gill cover, eye.",
+  "tags": [
+    "prop"
+  ],
+  "theme": "Fish",
+  "threshold": 0.85,
+  "tolerance": 0.08
+}

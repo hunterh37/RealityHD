@@ -1,0 +1,32 @@
+{
+  "budget": 15000,
+  "id": "sweatband",
+  "kind": "prop",
+  "materials": [
+    "fabric.wool"
+  ],
+  "name": "Sweatband",
+  "notes": "",
+  "parts": [
+    "terry cuff",
+    "edge bindings",
+    "stripes"
+  ],
+  "references": [],
+  "size": [
+    0.19,
+    0.07,
+    0.17
+  ],
+  "style": "sports terry cuff",
+  "summary": "Terry-cloth sweatband, 7 cm tall: oval stretch cuff, overlocked edge rolls, two red stripes.",
+  "tags": [
+    "prop",
+    "fabric",
+    "sports",
+    "decor"
+  ],
+  "theme": "Accessories",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

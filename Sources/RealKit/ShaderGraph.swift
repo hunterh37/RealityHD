@@ -91,6 +91,9 @@ public struct RealShaderOptions: Hashable, Sendable {
     public var vertexAO = true
     /// Vertex wind driven by uv1 = (weight, phase).
     public var wind = false
+    /// Procedural growth: object-space vertex displacement driven by `Growth` (0 seed ... 1 mature, above 1
+    /// overshoots). Height-staggered widening, rising stem, young-shoot bend and wobble. Needs the wind graph.
+    public var grow = false
     /// Fake subsurface: leaves glow with transmitted sun when seen against it.
     public var translucency = false
     /// Break up visible tiling on large surfaces: blend a second, rotated/scaled sample plus a
@@ -423,7 +426,9 @@ public enum RealShaderGraph {
         let surface = g.node("ND_realitykit_pbr_surfaceshader", surfaceInputs + [("bool", "hasPremultipliedAlpha", "0")], out: "token")
 
         var vertex: String?
-        if o.wind {
+        if o.wind || o.grow {
+            var ox = "0", oy = "0", oz = "0"
+            if o.wind {
             let uv1 = g.node("ND_texcoord_vector2", [("int", "index", "1")], out: "float2")
             let w = g.separate("ND_separate2_vector2", "float2", uv1, ["outx", "outy"])
             let wp = g.node("ND_position_vector3", [("string", "space", "\"world\"")], out: "float3")
@@ -448,9 +453,29 @@ public enum RealShaderGraph {
             let lArg = g.add(g.mul(t, g.param("LeafFlutterSpeed")), g.mul(ph, "6.2832"))
             let leaf = g.mul(g.mul(g.mul(g.sin(lArg), weight), gate), g.mul(g.param("WindStrength"), g.param("LeafFlutter")))
             let leaf2 = g.mul(g.mul(g.mul(g.sin(g.add(g.mul(lArg, "1.37"), "1.9")), weight), gate), g.mul(g.param("WindStrength"), g.param("LeafFlutter")))
-            let ox = g.add(g.add(g.mul(sway, dir[0]), flutter), leaf)
-            let oy = g.add(g.mul(flutter, "0.7"), g.mul(leaf2, "0.8"))
-            let oz = g.add(g.add(g.mul(sway, dir[2]), g.mul(flutter, "-0.6")), g.mul(leaf2, "-0.7"))
+            ox = g.add(g.add(g.mul(sway, dir[0]), flutter), leaf)
+            oy = g.add(g.mul(flutter, "0.7"), g.mul(leaf2, "0.8"))
+            oz = g.add(g.add(g.mul(sway, dir[2]), g.mul(flutter, "-0.6")), g.mul(leaf2, "-0.7"))
+            }
+            if o.grow {
+                let gp = g.node("ND_position_vector3", [("string", "space", "\"object\"")], out: "float3")
+                let q = g.separate("ND_separate3_vector3", "float3", gp, ["outx", "outy", "outz"])
+                func sub(_ a: String, _ b: String) -> String { g.node("ND_subtract_float", [("float", "in1", a), ("float", "in2", b)], out: "float") }
+                func clamp01(_ a: String) -> String { g.node("ND_clamp_float", [("float", "in", a), ("float", "low", "0"), ("float", "high", "1")], out: "float") }
+                let G = g.param("Growth"), H = g.param("GrowthHeight")
+                let hn = clamp01(g.node("ND_divide_float", [("float", "in1", q[1]), ("float", "in2", H)], out: "float"))
+                // Widening lags height: low parts open first, tips last.
+                let low = g.mul(hn, "0.7")
+                let widen = g.node("ND_smoothstep_float", [("float", "in", G), ("float", "low", low), ("float", "high", g.add(low, "0.3"))], out: "float")
+                let widen1 = sub(widen, "1")
+                let young = sub("1", clamp01(G))
+                let bend = g.mul(g.mul(g.mul(g.mul(hn, hn), young), H), "0.45")
+                let wobPhase = g.add(g.mul(G, "16"), g.add(g.mul(hn, "-7"), g.param("GrowSeed")))
+                let wob = g.mul(g.mul(g.sin(wobPhase), g.mul(hn, young)), g.mul(H, "0.05"))
+                ox = g.add(ox, g.add(g.mul(q[0], widen1), g.add(g.mul(bend, g.param("GrowBendX")), wob)))
+                oy = g.add(oy, g.mul(q[1], sub(G, "1")))
+                oz = g.add(oz, g.add(g.mul(q[2], widen1), g.add(g.mul(bend, g.param("GrowBendZ")), g.mul(wob, "-0.8"))))
+            }
             let off = g.node("ND_combine3_vector3", [("float", "in1", ox), ("float", "in2", oy), ("float", "in3", oz)], out: "float3")
             vertex = g.node("ND_realitykit_geometrymodifier_vertexshader", [("float3", "modelPositionOffset", off)], out: "token")
         }
@@ -490,6 +515,11 @@ public enum RealShaderGraph {
                 float inputs:Flutter = 0.3
                 float inputs:LeafFlutter = 0.12
                 float inputs:LeafFlutterSpeed = 11
+                float inputs:Growth = 1
+                float inputs:GrowthHeight = 1
+                float inputs:GrowBendX = 0
+                float inputs:GrowBendZ = 0
+                float inputs:GrowSeed = 0
                 float3 inputs:WindDirection = (0.8, 0, 0.6)
                 float3 inputs:SunDirection = (0, -1, 0)
                 float inputs:Translucency = 0.6

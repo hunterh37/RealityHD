@@ -1,0 +1,34 @@
+{
+  "budget": 9000,
+  "id": "choc-chip-cookie",
+  "kind": "prop",
+  "materials": [
+    "food.cookie-dough-cooked",
+    "food.chocolate-chunk"
+  ],
+  "name": "Choc Chip Cookie",
+  "notes": "",
+  "parts": [
+    "dough disc",
+    "chocolate chips",
+    "crumbs",
+    "cracked top"
+  ],
+  "references": [],
+  "size": [
+    0.107,
+    0.016,
+    0.122
+  ],
+  "style": "baked food",
+  "summary": "Chocolate chip cookie, 9 cm: baked dough disc with uneven edge, crackled top, chocolate chips and crumbs.",
+  "tags": [
+    "prop",
+    "food",
+    "kitchen",
+    "handheld"
+  ],
+  "theme": "Food",
+  "threshold": 0.85,
+  "tolerance": 0.12
+}

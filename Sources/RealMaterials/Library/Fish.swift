@@ -42,6 +42,8 @@ public extension MaterialLibrary {
             // Sky manta halves: one tone per loft so the dorsal/ventral split of the atlas never bands.
             skin("manta-top", 0x1A222C, 0x1A222C, 0x0C1016, rows: 0, bnd: 0.5, pat: 6, str: 0.35, op: 0.0, seed: 9111),
             skin("manta-belly", 0xE4E7EA, 0xE4E7EA, 0x9AA0A6, rows: 0, bnd: 0.5, pat: 0, str: 0, op: 0.0, seed: 9112),
+            skin("rainbow-trout-skin", 0x6E7A5A, 0xD8D4BC, 0x0E0E0C, rows: 90, bnd: 0.6, pat: 8, str: 0.95, op: 0.27, seed: 9111),
+            fin("trout-fin", 0x6A6A58, 0x8A8A74, 0x34342C, rays: 12, margin: 0.03, seed: 9134),
             fin("bass-fin", 0x3E3220, 0x5A4A30, 0x2A2014, rays: 14, margin: 0.06, seed: 9121),
             fin("largemouth-fin", 0x56603A, 0x7E8458, 0x3C4228, rays: 14, margin: 0, seed: 9122),
             fin("sunfish-fin", 0x6A5838, 0x8A7450, 0x2E2A22, rays: 12, margin: 0.05, seed: 9123),

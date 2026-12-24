@@ -1,0 +1,32 @@
+{
+  "budget": 10000,
+  "id": "judge-gavel",
+  "kind": "prop",
+  "materials": [
+    "wood.walnut",
+    "wood.mahogany",
+    "metal.brass"
+  ],
+  "name": "Judge gavel",
+  "notes": "",
+  "parts": [
+    "turned mallet head",
+    "handle",
+    "sound block",
+    "brass band"
+  ],
+  "references": [],
+  "size": [
+    0.288,
+    0.062,
+    0.116
+  ],
+  "style": "courtroom gavel",
+  "summary": "Judge's gavel and sound block: turned walnut head 0.10 m, mahogany handle 0.19 m, brass bands, round block.",
+  "tags": [
+    "prop"
+  ],
+  "theme": "Office",
+  "threshold": 0.85,
+  "tolerance": 0.08
+}
