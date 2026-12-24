@@ -1600,6 +1600,8 @@ public enum Props {
         StormRoc.self,
         SkyManta.self,
         MechHeron.self,
+        GraduationCap.self,
+        GraduationGown.self,
         // realityhd:prop
     ]
 }
